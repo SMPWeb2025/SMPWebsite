@@ -1,0 +1,15 @@
+{
+  "title": "CPI Calculation",
+  "calculation": {
+    "heading": "Calculation of SPI and CPI",
+    "formulaIntro": "Suppose in a given semester a student has taken four courses having credits C1, C2, C3 and C4 and grade points in those courses are G1, G2, G3 and G4 respectively. Then,",
+    "exampleIntro": "For example, if in a given semester a student has taken four courses having credits 6, 6, 8, and 6 and grade points in those courses are 10, 9, 6, 6 respectively. Then,",
+    "cpiIntro": "If the student has an SPI of 7.62 in the 1st semester worth (say) 32 credits and 8.2 in the next semester worth 36 credits, CPI (at the end of 2nd semester)",
+    "creditWeightage": "Do note that all semesters have more or less equal credit weightage, so it is important to do well throughout, and not just in final exams, in order to maintain a good CPI."
+  },
+  "grading": {
+    "heading": "Grading",
+    "body": "The system of grading here, in most courses, is relative. Grading in integral values out of 10 is done based on the student's performance throughout the semester and goes from 10 to 4 (AA-10, AB-9, BB-8, BC-7, CC-6, CD-5, DD-4).",
+    "rules": "Detailed rules can be found in the 'Rules and Regulations' booklet which you will receive subsequently."
+  }
+}
