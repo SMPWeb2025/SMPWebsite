@@ -1,15 +1,15 @@
 {
-  "title": "CPI Calculation",
+  "title": "CPI की गणना",
   "calculation": {
-    "heading": "Calculation of SPI and CPI",
-    "formulaIntro": "Suppose in a given semester a student has taken four courses having credits C1, C2, C3 and C4 and grade points in those courses are G1, G2, G3 and G4 respectively. Then,",
-    "exampleIntro": "For example, if in a given semester a student has taken four courses having credits 6, 6, 8, and 6 and grade points in those courses are 10, 9, 6, 6 respectively. Then,",
-    "cpiIntro": "If the student has an SPI of 7.62 in the 1st semester worth (say) 32 credits and 8.2 in the next semester worth 36 credits, CPI (at the end of 2nd semester)",
-    "creditWeightage": "Do note that all semesters have more or less equal credit weightage, so it is important to do well throughout, and not just in final exams, in order to maintain a good CPI."
+    "heading": "SPI और CPI की गणना",
+    "formulaIntro": "मान लीजिए किसी सेमेस्टर में एक छात्र ने चार कोर्स लिए हैं, जिनके क्रेडिट C1, C2, C3 और C4 हैं और उन कोर्सों में ग्रेड पॉइंट क्रमशः G1, G2, G3 और G4 हैं। तब,",
+    "exampleIntro": "उदाहरण के लिए, यदि किसी सेमेस्टर में एक छात्र ने चार कोर्स लिए हैं, जिनके क्रेडिट 6, 6, 8 और 6 हैं और उन कोर्सों में ग्रेड पॉइंट क्रमशः 10, 9, 6, 6 हैं। तब,",
+    "cpiIntro": "यदि किसी छात्र का पहले सेमेस्टर में SPI 7.62 है, जो (मान लें) 32 क्रेडिट का है, और अगले सेमेस्टर में 8.2 है, जो 36 क्रेडिट का है, तो (दूसरे सेमेस्टर के अंत में) CPI",
+    "creditWeightage": "ध्यान रहे कि सभी सेमेस्टरों का क्रेडिट भार लगभग बराबर होता है, इसलिए अच्छा CPI बनाए रखने के लिए केवल अंतिम परीक्षाओं में ही नहीं, बल्कि पूरे समय अच्छा प्रदर्शन करना ज़रूरी है।"
   },
   "grading": {
-    "heading": "Grading",
-    "body": "The system of grading here, in most courses, is relative. Grading in integral values out of 10 is done based on the student's performance throughout the semester and goes from 10 to 4 (AA-10, AB-9, BB-8, BC-7, CC-6, CD-5, DD-4).",
-    "rules": "Detailed rules can be found in the 'Rules and Regulations' booklet which you will receive subsequently."
+    "heading": "ग्रेडिंग",
+    "body": "यहाँ ज़्यादातर कोर्सों में ग्रेडिंग सापेक्ष (relative) होती है। सेमेस्टर भर के छात्र के प्रदर्शन के आधार पर 10 में से पूर्णांक मानों में ग्रेडिंग की जाती है, जो 10 से 4 तक जाती है (AA-10, AB-9, BB-8, BC-7, CC-6, CD-5, DD-4)।",
+    "rules": "विस्तृत नियम 'Rules and Regulations' पुस्तिका में मिल जाएँगे, जो आपको बाद में दी जाएगी।"
   }
 }
