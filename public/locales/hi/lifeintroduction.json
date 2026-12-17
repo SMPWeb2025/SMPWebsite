@@ -1,23 +1,23 @@
 {
-  "title": "Introduction",
+  "title": "परिचय",
   "address": {
-    "intro": "So once you come to IITB, your address will read something like this:",
-    "room": "Room # ___, Hostel __"
+    "intro": "तो IITB आने के बाद आपका पता कुछ इस तरह होगा:",
+    "room": "कमरा # ___, हॉस्टल __"
   },
   "hostelLife": {
-    "body": "Hostel life at IIT Bombay is quite an integral part of your stay here. Although for some of you, it might seem a little difficult to adjust to at first, you will soon fall in love with your new home. You can find some more information in the section on Hostels."
+    "body": "IIT बॉम्बे में हॉस्टल जीवन यहाँ के आपके प्रवास का एक अहम हिस्सा है। हालाँकि आप में से कुछ को शुरुआत में इसमें ढलना थोड़ा मुश्किल लग सकता है, लेकिन जल्द ही आपको अपने नए घर से प्यार हो जाएगा। आप हॉस्टल वाले सेक्शन में कुछ और जानकारी पा सकते हैं।"
   },
   "campusLife": {
-    "body": "As the hostels are within the campus, your entire life will be usually contained in the campus itself with the occasional outings in search of good food or for treats. Consequently, the campus is well fitted to address all of your needs, be it your daily necessities or your health. We also have a couple of guesthouses which you can avail of (probably) in case you have someone coming over to visit."
+    "body": "चूँकि हॉस्टल कैंपस के भीतर ही हैं, आपका पूरा जीवन आमतौर पर कैंपस में ही सिमटा रहेगा, बस कभी-कभार अच्छे खाने की तलाश में या ट्रीट के लिए बाहर निकलना होगा। इसलिए कैंपस आपकी सभी ज़रूरतों को पूरा करने के लिए अच्छी तरह तैयार है, चाहे वे रोज़मर्रा की ज़रूरतें हों या आपका स्वास्थ्य। हमारे यहाँ कुछ गेस्टहाउस भी हैं, जिनका आप (शायद) तब उपयोग कर सकते हैं जब आपसे मिलने कोई आ रहा हो।"
   },
   "closing": {
-    "body": "We hope these pages answer some of your questions and give you a basic picture of the hostel life. We look forward to having you amongst us and hope that you look forward to it too."
+    "body": "हमें उम्मीद है कि ये पन्ने आपके कुछ सवालों के जवाब देंगे और आपको हॉस्टल जीवन की एक बुनियादी तस्वीर देंगे। हम आपको अपने बीच पाने के लिए उत्सुक हैं और आशा करते हैं कि आप भी इसके लिए उत्सुक होंगे।"
   },
   "contact": {
-    "intro": "For more information, you can contact:",
-    "role": "General Secretary, Hostel Affairs (GSHA)",
-    "institute": "Indian Institute of Technology, Bombay"
+    "intro": "अधिक जानकारी के लिए आप संपर्क कर सकते हैं:",
+    "role": "महासचिव, हॉस्टल अफ़ेयर्स (GSHA)",
+    "institute": "भारतीय प्रौद्योगिकी संस्थान, बॉम्बे"
   },
-  "videoIntro": "Here is a video showing the beautiful campus of our Institute",
-  "campusTourTitle": "IIT Bombay Campus Tour"
+  "videoIntro": "यह रहा हमारे संस्थान के सुंदर कैंपस को दिखाने वाला एक वीडियो",
+  "campusTourTitle": "IIT बॉम्बे कैंपस टूर"
 }

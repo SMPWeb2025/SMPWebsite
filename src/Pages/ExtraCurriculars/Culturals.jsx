@@ -11,7 +11,7 @@ const Culturals = () => {
     const content = (<>
         <h1 className="text-4xl font-bold mb-5">{t("text.0")}</h1>
         <p className="mb-4">
-            <Trans i18nKey="cultScene.intro" t={t} components={{ bold: <b /> }} />
+            <Trans i18nKey="text.cultScene.intro" t={t} components={{ bold: <b /> }} />
         </p>
         <p className="mb-4">{t("text.4")}<br />{t("text.5")}<a className="text-blue-600 hover:underline" style={{ padding: '0' }} target="_blank" href="https://gymkhana.iitb.ac.in/~culturals/">https://gymkhana.iitb.ac.in/~culturals/</a><br />{t("text.6")}<a className="text-blue-600 hover:underline" style={{ padding: '0' }} target="_blank" href="https://facebook.com/IITBCult">https://facebook.com/IITBCult</a>
         </p>

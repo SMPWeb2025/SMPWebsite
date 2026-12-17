@@ -1,36 +1,36 @@
 {
-  "title": "In & Around the Campus",
-  "introduction": "Throughout your course here in IITB you might need various stuff from everyday items like toothpaste and soap to books for subjects. It is a good idea to familiarize yourself with the various shops and places within the campus and outside it.",
+  "title": "कैंपस में और उसके आसपास",
+  "introduction": "IITB में अपने कोर्स के दौरान आपको तरह-तरह की चीज़ों की ज़रूरत पड़ सकती है, टूथपेस्ट और साबुन जैसी रोज़मर्रा की चीज़ों से लेकर विषयों की किताबों तक। कैंपस के भीतर और बाहर की अलग-अलग दुकानों और जगहों से परिचित हो जाना अच्छा विचार है।",
   "books": {
-    "heading": "Books",
-    "body": "For buying books, we have a shop called <bookworld>Book World</bookworld> on campus in the <gulmoharbuilding>Gulmohar Building</gulmoharbuilding> where you can get discounts on course-related books. Alternatively, the \"<popularbookstore>Popular Book Store</popularbookstore>\" at <ypgate>YP Gate</ypgate>, or <jayambe>Jay Ambe</jayambe> bookshop near <maingate>Main Gate</maingate> also accept books back at half price at semester end."
+    "heading": "किताबें",
+    "body": "किताबें खरीदने के लिए कैंपस में <gulmoharbuilding>Gulmohar Building</gulmoharbuilding> में <bookworld>Book World</bookworld> नाम की दुकान है, जहाँ कोर्स से जुड़ी किताबों पर आपको छूट मिल सकती है। इसके अलावा, <ypgate>YP Gate</ypgate> पर \"<popularbookstore>Popular Book Store</popularbookstore>\" या <maingate>Main Gate</maingate> के पास <jayambe>Jay Ambe</jayambe> बुकशॉप भी सेमेस्टर के अंत में किताबें आधी कीमत पर वापस ले लेती हैं।"
   },
   "dailyNeeds": {
-    "heading": "Daily needs",
-    "body": "For basic amenities, go to the hostel <xerox>Xerox</xerox> shop or the <hostelshops>Hostel 12/18</hostelshops> shops. The <ypmarket>YP market</ypmarket> has a post office, dry cleaner, tailor and barber. Quick commerce apps like <zepto>Zepto</zepto>, <blinkit>Blinkit</blinkit>, and <instamart>Instamart</instamart> deliver essentials straight to your hostel within minutes."
+    "heading": "रोज़मर्रा की ज़रूरतें",
+    "body": "बुनियादी ज़रूरत की चीज़ों के लिए हॉस्टल की <xerox>Xerox</xerox> दुकान या <hostelshops>Hostel 12/18</hostelshops> की दुकानों पर जाएँ। <ypmarket>YP market</ypmarket> में डाकघर, ड्राई क्लीनर, दर्ज़ी और नाई हैं। <zepto>Zepto</zepto>, <blinkit>Blinkit</blinkit> और <instamart>Instamart</instamart> जैसे क्विक कॉमर्स ऐप ज़रूरी सामान मिनटों में सीधे आपके हॉस्टल तक पहुँचा देते हैं।"
   },
   "banks": {
-    "heading": "Banks and ATMs",
-    "body": "Two major banks operate inside <iitb>IITB</iitb>: <canarabank>Canara Bank</canarabank> (<gulmoharbuilding>Gulmohar Building</gulmoharbuilding>) and <sbi>SBI</sbi>. On orientation day, both banks set up temporary stalls in the lecture hall complex for account opening with debit cards provided on the spot."
+    "heading": "बैंक और ATM",
+    "body": "<iitb>IITB</iitb> के अंदर दो प्रमुख बैंक काम करते हैं: <canarabank>Canara Bank</canarabank> (<gulmoharbuilding>Gulmohar Building</gulmoharbuilding>) और <sbi>SBI</sbi>। ओरिएंटेशन के दिन, दोनों बैंक लेक्चर हॉल कॉम्प्लेक्स में खाता खोलने के लिए अस्थायी स्टॉल लगाते हैं, जहाँ डेबिट कार्ड मौके पर ही दे दिए जाते हैं।"
   },
   "restaurants": {
-    "heading": "Restaurants and Eateries",
-    "hostelCanteens": "<bold>Hostel Canteens:</bold> Every hostel has its own canteen for inexpensive food, quick meals, and late-night snacks.",
-    "withinInstitute": "<bold>Within the Institute:</bold> <gulmoharrestaurant>Gulmohar Restaurant</gulmoharrestaurant>, <dominospizza>Domino's Pizza</dominospizza> (near <hostelone>Hostel 1</hostelone>), <kresit>KReSIT</kresit> canteen, <lhcfoodcourt>LHC Food Court</lhcfoodcourt>, <cafe>Cafe 92</cafe>, <ccd>CCD</ccd> (<esedbuilding>ESED building</esedbuilding>), <laxmi>Laxmi</laxmi> (near <maingate>Main Gate</maingate>).",
-    "hiranandani": "<bold><hiranandani>Hiranandani</hiranandani>:</bold> <kfc>KFC</kfc>, <subway>Subway</subway>, <pizzahut>Pizza Hut</pizzahut>, <starbucks>Starbucks</starbucks>, <naturals>Naturals</naturals>, <baskinrobbins>Baskin Robbins</baskinrobbins> and many more."
+    "heading": "रेस्तराँ और खाने-पीने की जगहें",
+    "hostelCanteens": "<bold>हॉस्टल कैंटीन:</bold> हर हॉस्टल की अपनी कैंटीन है, जहाँ सस्ता खाना, झटपट भोजन और देर रात के स्नैक्स मिलते हैं।",
+    "withinInstitute": "<bold>संस्थान के भीतर:</bold> <gulmoharrestaurant>Gulmohar Restaurant</gulmoharrestaurant>, <dominospizza>Domino's Pizza</dominospizza> (<hostelone>Hostel 1</hostelone> के पास), <kresit>KReSIT</kresit> कैंटीन, <lhcfoodcourt>LHC Food Court</lhcfoodcourt>, <cafe>Cafe 92</cafe>, <ccd>CCD</ccd> (<esedbuilding>ESED building</esedbuilding>), <laxmi>Laxmi</laxmi> (<maingate>Main Gate</maingate> के पास)।",
+    "hiranandani": "<bold><hiranandani>Hiranandani</hiranandani>:</bold> <kfc>KFC</kfc>, <subway>Subway</subway>, <pizzahut>Pizza Hut</pizzahut>, <starbucks>Starbucks</starbucks>, <naturals>Naturals</naturals>, <baskinrobbins>Baskin Robbins</baskinrobbins> और भी बहुत कुछ।"
   },
   "entertainment": {
-    "heading": "Entertainment",
-    "cinema": "<bold>Cinema:</bold> <pvr>PVR</pvr> (<mulund>Mulund</mulund>), <cinepolis>Cinepolis</cinepolis> (<bhandup>Bhandup</bhandup>), <inox>Inox</inox> (<ghatkopar>Ghatkopar</ghatkopar>), and <carnivalhuma>Carnival Huma</carnivalhuma> (<kanjurmarg>Kanjurmarg</kanjurmarg>).",
-    "sports": "<bold>Sports:</bold> Watch cricket at <wankhedestadium>Wankhede Stadium</wankhedestadium>.",
-    "theatreMusic": "<bold>Theatre and Music:</bold> <prithvitheatre>Prithvi Theatre</prithvitheatre> offers student discounts on Tuesdays and Wednesdays.",
-    "sightseeing": "<bold>Sightseeing:</bold> <gatewayofindia>Gateway of India</gatewayofindia>, <marinedrive>Marine Drive</marinedrive>, <hajiali>Haji Ali</hajiali>, <elephantacaves>Elephanta Caves</elephantacaves>."
+    "heading": "मनोरंजन",
+    "cinema": "<bold>सिनेमा:</bold> <pvr>PVR</pvr> (<mulund>Mulund</mulund>), <cinepolis>Cinepolis</cinepolis> (<bhandup>Bhandup</bhandup>), <inox>Inox</inox> (<ghatkopar>Ghatkopar</ghatkopar>) और <carnivalhuma>Carnival Huma</carnivalhuma> (<kanjurmarg>Kanjurmarg</kanjurmarg>)।",
+    "sports": "<bold>खेल:</bold> <wankhedestadium>Wankhede Stadium</wankhedestadium> में क्रिकेट देखें।",
+    "theatreMusic": "<bold>थिएटर और संगीत:</bold> <prithvitheatre>Prithvi Theatre</prithvitheatre> मंगलवार और बुधवार को छात्रों को छूट देता है।",
+    "sightseeing": "<bold>घूमने की जगहें:</bold> <gatewayofindia>Gateway of India</gatewayofindia>, <marinedrive>Marine Drive</marinedrive>, <hajiali>Haji Ali</hajiali>, <elephantacaves>Elephanta Caves</elephantacaves>।"
   },
   "transport": {
-    "heading": "Public Transport @ IITB",
-    "cycling": "<bold>Cycling:</bold> Quick, eco-friendly and fun. Cycle repair shops at <marketgate>Market Gate</marketgate> and near <hthree>H3</hthree>.",
-    "eshuttle": "<bold><eshuttle>E-Shuttle</eshuttle>:</bold> Runs between residential and academic area for <inr>INR 10</inr> per ride.",
-    "autorickshaws": "<bold>Auto-rickshaws:</bold> Available inside and outside the institute.",
-    "taxis": "<bold>Taxis:</bold> <uber>Uber</uber> and <ola>Ola</ola> for comfortable group travel."
+    "heading": "IITB में सार्वजनिक परिवहन",
+    "cycling": "<bold>साइकिलिंग:</bold> तेज़, पर्यावरण के अनुकूल और मज़ेदार। साइकिल रिपेयर की दुकानें <marketgate>Market Gate</marketgate> पर और <hthree>H3</hthree> के पास हैं।",
+    "eshuttle": "<bold><eshuttle>E-Shuttle</eshuttle>:</bold> आवासीय और शैक्षणिक क्षेत्र के बीच चलती है, प्रति सफ़र <inr>INR 10</inr> में।",
+    "autorickshaws": "<bold>ऑटो-रिक्शा:</bold> संस्थान के अंदर और बाहर उपलब्ध।",
+    "taxis": "<bold>टैक्सी:</bold> समूह में आरामदेह सफ़र के लिए <uber>Uber</uber> और <ola>Ola</ola>।"
   }
 }

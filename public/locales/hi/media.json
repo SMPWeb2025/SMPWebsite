@@ -1,24 +1,24 @@
 {
-  "title": "Media",
+  "title": "मीडिया",
   "introduction": {
-    "body": "The Institute has a very active media scene in terms of Newsletters, Magazines, Video coverage and IITB Radio. While Insight, the media body of IIT Bombay, releases newsletters specifically for freshmen, amongst others, several departments and institute bodies also put out their own newsletters. IIT BBC pioneers the video content scene in the campus, and to cater to those who enjoy radio, we also have the IITB radio."
+    "body": "संस्थान में न्यूज़लेटर, पत्रिकाओं, वीडियो कवरेज और IITB रेडियो के मामले में मीडिया का माहौल बहुत सक्रिय है। जहाँ IIT बॉम्बे की मीडिया संस्था Insight अन्य चीज़ों के साथ-साथ खास तौर पर नए छात्रों के लिए न्यूज़लेटर निकालती है, वहीं कई विभाग और संस्थान की संस्थाएँ भी अपने न्यूज़लेटर निकालती हैं। IIT BBC कैंपस में वीडियो कंटेंट का अग्रणी है, और रेडियो पसंद करने वालों के लिए हमारे पास IITB रेडियो भी है।"
   },
   "newsletters": {
-    "heading": "Newsletters and Magazines",
-    "body": "Insight is currently the only active media body in the institute run voluntarily by students. Aawaaz was the media body for Hindi but is now dissolved."
+    "heading": "न्यूज़लेटर और पत्रिकाएँ",
+    "body": "Insight फ़िलहाल संस्थान की एकमात्र सक्रिय मीडिया संस्था है, जिसे छात्र स्वेच्छा से चलाते हैं। Aawaaz हिंदी की मीडिया संस्था थी, लेकिन अब भंग हो चुकी है।"
   },
   "insight": {
     "heading": "Insight",
-    "body": "If you like writing, have a flair for journalism and you want to work on high impact pieces that usher changes in the institute or simply want to publish a few leisure pieces for light reading and humour you would like to work with the student media body Insight. Insight publishes online content on their website along with offline newsletters which are delivered door to door. Watch out for their Freshmen specific newsletter, started from 2013, which you will be receiving in August!"
+    "body": "अगर आपको लिखना पसंद है, पत्रकारिता में आपकी रुचि है और आप ऐसे प्रभावशाली लेखों पर काम करना चाहते हैं जो संस्थान में बदलाव लाएँ, या बस हल्के-फुल्के पढ़ने और हास्य के लिए कुछ लेख प्रकाशित करना चाहते हैं, तो आप छात्र मीडिया संस्था Insight के साथ काम करना चाहेंगे। Insight अपनी वेबसाइट पर ऑनलाइन कंटेंट प्रकाशित करती है, साथ ही ऑफ़लाइन न्यूज़लेटर भी, जो घर-घर पहुँचाए जाते हैं। उनके फ़्रेशर्स के लिए खास न्यूज़लेटर पर नज़र रखें, जो 2013 से शुरू हुआ और जो आपको अगस्त में मिलेगा!"
   },
   "broadcasting": {
-    "heading": "IIT Bombay Broadcasting Channel",
-    "body": "IITBBC is a specific wing of Insight focussing on video coverage of events happening in the institute. If you are interested in real time coverage of news in the institute and working on video editing you should definitely work with IITBBC."
+    "heading": "IIT बॉम्बे ब्रॉडकास्टिंग चैनल",
+    "body": "IITBBC, Insight की एक खास शाखा है जो संस्थान में होने वाले आयोजनों के वीडियो कवरेज पर केंद्रित है। अगर आपकी रुचि संस्थान की खबरों के रियल-टाइम कवरेज और वीडियो एडिटिंग पर काम करने में है, तो आपको IITBBC के साथ ज़रूर काम करना चाहिए।"
   },
   "enspace": {
     "heading": "EnSpace",
-    "bodyBeforeLink": "E-Cell publishes a magazine EnSpace which aims to promote entrepreneurial awareness through an interesting mix of articles, interviews and informative pieces. You can find the EnSpace publications",
-    "linkText": "here",
-    "bodyAfterLink": "."
+    "bodyBeforeLink": "E-Cell EnSpace नाम की एक पत्रिका प्रकाशित करता है, जिसका उद्देश्य लेखों, साक्षात्कारों और जानकारीपूर्ण सामग्री के रोचक मिश्रण के ज़रिए उद्यमशीलता के प्रति जागरूकता बढ़ाना है। आप EnSpace के प्रकाशन",
+    "linkText": "यहाँ",
+    "bodyAfterLink": " पा सकते हैं।"
   }
 }

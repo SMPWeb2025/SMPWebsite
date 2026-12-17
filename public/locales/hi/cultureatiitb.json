@@ -1,117 +1,117 @@
 {
-  "title": "Hostel Culture",
+  "title": "हॉस्टल कल्चर",
   "allocation": {
-    "heading": "Hostel Allocation",
-    "intro": "Room allotment for first year students will be done in following manner this year :",
-    "boys": "For Boys – Students will be allotted either Hostel 15 or Hostel 16.",
-    "girls": "For Girls – A separate wing of Hostel 16 (Hostel 16C) is allotted to girls.",
-    "structure": "Hostel structure: On each floor, there are three subsections (called wings) – each wing has 6 rooms, each of which will be shared by 2 students.",
-    "roomTime": "You get the room right when you reach IIT Bombay (on the day of registrations i.e. 20th July 2026), after arriving and noting down your details in the hostel warden’s office."
+    "heading": "हॉस्टल आवंटन",
+    "intro": "इस वर्ष प्रथम वर्ष के छात्रों के लिए कमरों का आवंटन इस प्रकार किया जाएगा :",
+    "boys": "लड़कों के लिए – छात्रों को हॉस्टल 15 या हॉस्टल 16 में कमरा दिया जाएगा।",
+    "girls": "लड़कियों के लिए – हॉस्टल 16 का एक अलग विंग (हॉस्टल 16C) लड़कियों को दिया गया है।",
+    "structure": "हॉस्टल की संरचना: हर मंज़िल पर तीन उप-भाग (जिन्हें विंग कहा जाता है) हैं – प्रत्येक विंग में 6 कमरे हैं, और हर कमरा 2 छात्रों द्वारा साझा किया जाएगा।",
+    "roomTime": "IIT बॉम्बे पहुँचते ही (रजिस्ट्रेशन के दिन यानी 20 जुलाई 2026 को), हॉस्टल वार्डन के कार्यालय में पहुँचकर अपना विवरण दर्ज करवाने के बाद आपको कमरा मिल जाता है।"
   },
   "amenities": {
-    "heading": "Basic Amenities",
-    "body": "Each room has a pair of beds, tables, chairs, ceiling fans, tube lights, cupboards and are equipped with 24x7 high speed internet connectivity. There are 2 washrooms per 6 rooms with 24x7 running water (both hot and cold). Each Hostel has a mess (dining hall), a computer room, a gym, a TV, sports grounds and indoor games like Table Tennis, Carrom, Chess, the equipment for which can be availed against your ID Card. Also, stationery and xerox shops are present in Hostel 15 and 16 for fulfilling basic requirements."
+    "heading": "बुनियादी सुविधाएँ",
+    "body": "हर कमरे में दो बिस्तर, मेज़ें, कुर्सियाँ, सीलिंग फ़ैन, ट्यूबलाइट, अलमारियाँ हैं और 24x7 हाई-स्पीड इंटरनेट कनेक्टिविटी उपलब्ध है। हर 6 कमरों पर 2 वॉशरूम हैं, जिनमें 24x7 बहता पानी (गर्म और ठंडा दोनों) मिलता है। हर हॉस्टल में एक मेस (भोजनालय), एक कंप्यूटर रूम, एक जिम, एक टीवी, खेल के मैदान और टेबल टेनिस, कैरम, शतरंज जैसे इनडोर खेल हैं, जिनका सामान आप अपने ID कार्ड पर ले सकते हैं। इसके अलावा, बुनियादी ज़रूरतें पूरी करने के लिए हॉस्टल 15 और 16 में स्टेशनरी और ज़ेरॉक्स की दुकानें हैं।"
   },
   "roomChange": {
-    "heading": "Hostel/Room Change",
-    "body": "The procedure of shifting rooms basically goes through the warden of the hostel through a written application citing the reasons for the change. It will be a great experience to have a new person as a roommate which will eventually help you in making new friends which you'll cherish for your life. Though, definitely if both of you agree, it will make things easier."
+    "heading": "हॉस्टल/कमरा बदलना",
+    "body": "कमरे बदलने की प्रक्रिया मूल रूप से हॉस्टल वार्डन के माध्यम से होती है, जिसमें बदलाव के कारण बताते हुए लिखित आवेदन देना होता है। एक नए व्यक्ति को रूममेट के रूप में पाना बेहतरीन अनुभव होगा, जो आगे चलकर आपको नए दोस्त बनाने में मदद करेगा, जिन्हें आप ज़िंदगी भर संजोकर रखेंगे। हालाँकि, अगर आप दोनों सहमत हों तो चीज़ें ज़रूर आसान हो जाएँगी।"
   },
   "visitors": {
-    "heading": "Rules for visitors",
-    "body": "Parents are not allowed to stay in the hostels without prior permission from the Hostel Coordinating Unit (HCU). Till 10 PM, female visitors to boys hostels and boys wings and male visitors to girls hostel and girls wing in Hostel 16 are allowed, after entering details in a register kept with the security at the hostel entrance and after depositing the host's I-Card. After 10PM, entry is restricted only to the common areas — Mess, Lounge and Canteen."
+    "heading": "आगंतुकों के लिए नियम",
+    "body": "हॉस्टल कोऑर्डिनेटिंग यूनिट (HCU) की पूर्व अनुमति के बिना माता-पिता को हॉस्टल में रुकने की अनुमति नहीं है। रात 10 बजे तक, लड़कों के हॉस्टलों और लड़कों के विंगों में महिला आगंतुकों तथा लड़कियों के हॉस्टल और हॉस्टल 16 के लड़कियों के विंग में पुरुष आगंतुकों को आने की अनुमति है, बशर्ते हॉस्टल के प्रवेश द्वार पर सुरक्षा के पास रखे रजिस्टर में विवरण दर्ज किया जाए और मेज़बान का I-Card जमा किया जाए। रात 10 बजे के बाद, प्रवेश केवल साझा क्षेत्रों — मेस, लाउंज और कैंटीन — तक सीमित है।"
   },
   "activities": {
-    "heading": "Hostel Activities",
-    "body": "There are a plethora of activities that go around in the hostel which makes life fun. Lot of intra hostel events and competitions (among your hostel inmates) or practice for inter hostel (with other hostels) competitions in sports and cultural activities take place all year round. Also, a variety of festivals like Lohri, Holi, Ganesh Chaturthi, Janmashtami, Dussehra, Diwali etc. are celebrated in the hostels, along with flag hoisting on Republic Day and Independence Day, keeping the atmosphere in the hostels vibrant and full of life all year round. Do participate in whatever interests you, of course after having devoted enough time to academics. It helps in breaking the ice and socializing with your batchmates and seniors."
+    "heading": "हॉस्टल गतिविधियाँ",
+    "body": "हॉस्टल में ढेरों गतिविधियाँ चलती रहती हैं जो ज़िंदगी को मज़ेदार बनाती हैं। साल भर खेल और सांस्कृतिक गतिविधियों में हॉस्टल के भीतर (आपके हॉस्टल के साथियों के बीच) कई आयोजन और प्रतियोगिताएँ होती हैं, या अंतर-हॉस्टल (दूसरे हॉस्टलों के साथ) प्रतियोगिताओं की प्रैक्टिस होती है। साथ ही, लोहड़ी, होली, गणेश चतुर्थी, जन्माष्टमी, दशहरा, दिवाली आदि कई त्योहार हॉस्टलों में मनाए जाते हैं, और गणतंत्र दिवस तथा स्वतंत्रता दिवस पर झंडा फहराया जाता है, जिससे हॉस्टलों का माहौल साल भर जीवंत और ऊर्जा से भरा रहता है। जिसमें भी आपकी रुचि हो उसमें हिस्सा लें, बेशक पढ़ाई को पर्याप्त समय देने के बाद। इससे अपने बैचमेट्स और सीनियर्स के साथ घुलने-मिलने और संकोच तोड़ने में मदद मिलती है।"
   },
   "council": {
-    "heading": "Hostel Council",
-    "body": "The hostel council is divided into Cultural (Cult), Maintenance (Maint), Mess and Sports. Each of these councils is headed by Hostel Councillors (or Cos - generally third year students or thirdies) with Hostel Secretaries (Secys - second year students or sophies) assisting them in the administration of the hostels. All cultural programs and activities are the responsibility of the Cult Council; likewise all sports events are managed by the Sports Council. The Mess Council looks after mess and canteen while the Maint Council ensures proper working of the common areas and the hostel maintenance. All the councils are supervised by the Hostel General Secretary (GSec - a fourthie or fifthie = big daddies). To oversee hostel funds and the Student Council, every hostel has a Hall Manager and a Warden and to assist them, there are Warden Nominees. Every hostel also has an Alumni Secretary to maintain cordial relations with the hostel alumni. Computer Secretary (Comp Secy) takes care of the Computer Room and Internet connection problems while Technical Secretary (Tech Secy) manages the Technical Events at hostel and institute level. More details on the specific functions of each council member would be conveyed to you once you reach here."
+    "heading": "हॉस्टल काउंसिल",
+    "body": "हॉस्टल काउंसिल कल्चरल (Cult), मेंटेनेंस (Maint), मेस और स्पोर्ट्स में बँटी होती है। इनमें से हर काउंसिल का नेतृत्व हॉस्टल काउंसलर (या Cos - आमतौर पर तृतीय वर्ष के छात्र या thirdies) करते हैं, और हॉस्टल सेक्रेटरी (Secys - द्वितीय वर्ष के छात्र या sophies) हॉस्टलों के प्रशासन में उनकी सहायता करते हैं। सभी सांस्कृतिक कार्यक्रमों और गतिविधियों की ज़िम्मेदारी Cult काउंसिल की है; इसी तरह सभी खेल आयोजन स्पोर्ट्स काउंसिल संभालती है। मेस काउंसिल मेस और कैंटीन की देखरेख करती है, जबकि Maint काउंसिल साझा क्षेत्रों के सही संचालन और हॉस्टल के रखरखाव को सुनिश्चित करती है। सभी काउंसिलों की निगरानी हॉस्टल जनरल सेक्रेटरी (GSec - एक fourthie या fifthie = big daddies) करते हैं। हॉस्टल के फंड और स्टूडेंट काउंसिल की देखरेख के लिए हर हॉस्टल में एक हॉल मैनेजर और एक वार्डन होते हैं, और उनकी सहायता के लिए वार्डन नॉमिनी होते हैं। हर हॉस्टल में एक एलुमनाई सेक्रेटरी भी होता है, जो हॉस्टल के पूर्व छात्रों के साथ सौहार्दपूर्ण संबंध बनाए रखता है। कंप्यूटर सेक्रेटरी (Comp Secy) कंप्यूटर रूम और इंटरनेट कनेक्शन की समस्याओं का ध्यान रखता है, जबकि टेक्निकल सेक्रेटरी (Tech Secy) हॉस्टल और संस्थान स्तर के तकनीकी आयोजनों को संभालता है। हर काउंसिल सदस्य के विशिष्ट कार्यों की अधिक जानकारी आपको यहाँ पहुँचने के बाद दी जाएगी।"
   },
   "spirit": {
-    "heading": "Hostel Spirit and Wing Culture",
-    "body": "This is the best part of the whole year. With time, all hostel residents become part of one big family. For nothing else but the sense of belonging, you are expected to support and cheer for your hostel and other residents in inter hostel events (this includes hooting for your hostel during the freshman orientation programmes for various clubs, of which you will come to know in due time :P). Blocks of some 10-15 rooms constitute a wing in each hostel and your wingmates (wingies) will be your immediate support group in more ways than one. We cherish the time we have spent with our wingies and we hope you do so too. Your wingies might be people from very diverse backgrounds but do not let that hinder interaction in any way. In fact, use it to your advantage. You would go with your wingies on intra hostel volley and cricket matches, treats (birthdays, crack acads, mentor's placement et al), treks, tours, hang-outs etc all the time. At the same time, socialize with other hostelers - batchmates and seniors alike - all the time. Also, ragging, simply, is a strict no no! Strict actions (expulsion from IITB) are taken against those found guilty."
+    "heading": "हॉस्टल स्पिरिट और विंग कल्चर",
+    "body": "यह पूरे साल का सबसे बेहतरीन हिस्सा है। समय के साथ, हॉस्टल के सभी निवासी एक बड़े परिवार का हिस्सा बन जाते हैं। सिर्फ़ अपनेपन की भावना के लिए, आपसे अपेक्षा की जाती है कि आप अंतर-हॉस्टल आयोजनों में अपने हॉस्टल और दूसरे निवासियों का साथ दें और उनका हौसला बढ़ाएँ (इसमें विभिन्न क्लबों के फ्रेशर्स ओरिएंटेशन कार्यक्रमों के दौरान अपने हॉस्टल के लिए नारे लगाना भी शामिल है, जिनके बारे में आपको समय आने पर पता चल जाएगा :P)। लगभग 10-15 कमरों के ब्लॉक हर हॉस्टल में एक विंग बनाते हैं, और आपके विंग के साथी (wingies) कई मायनों में आपका सबसे नज़दीकी सहारा होंगे। हमने अपने wingies के साथ जो समय बिताया है उसे हम संजोकर रखते हैं, और उम्मीद है आप भी ऐसा ही करेंगे। आपके wingies बहुत अलग-अलग पृष्ठभूमि के लोग हो सकते हैं, लेकिन इसे आपसी मेलजोल में किसी भी तरह रुकावट न बनने दें। बल्कि, इसे अपने फ़ायदे के लिए इस्तेमाल करें। आप अपने wingies के साथ हॉस्टल के भीतर होने वाले वॉलीबॉल और क्रिकेट मैचों, ट्रीट (जन्मदिन, crack acads, मेंटर की प्लेसमेंट आदि), ट्रेक, टूर, घूमने-फिरने वगैरह में हमेशा जाएँगे। साथ ही, दूसरे हॉस्टलवासियों - बैचमेट्स और सीनियर्स दोनों - के साथ भी हमेशा घुलते-मिलते रहें। और हाँ, रैगिंग बिल्कुल, सीधे-सीधे, सख़्त मना है! दोषी पाए जाने वालों के खिलाफ़ कड़ी कार्रवाई (IITB से निष्कासन) की जाती है।"
   },
   "lingo": {
-    "title": "Lingo",
+    "title": "Lingo (संस्थान की बोली)",
     "pos": {
-      "adj": "adj",
-      "noun": "noun",
-      "verb": "verb",
-      "excl": "excl.",
-      "verbNoun": "verb, also noun",
-      "adjSuffix": "adj. - suff."
+      "adj": "विशेषण",
+      "noun": "संज्ञा",
+      "verb": "क्रिया",
+      "excl": "विस्मयादिबोधक",
+      "verbNoun": "क्रिया, संज्ञा भी",
+      "adjSuffix": "विशेषण - प्रत्यय"
     },
     "entries": {
-      "arbit": { "def": "Short for arbitrary. Something you say when you can’t think of anything else to say." },
-      "bandi": { "def": "A word used for all girls, which is generally a rare species in IITB" },
-      "chamka": { "def": "Used to specify understanding anything be it a new word, a joke or any abstract concept" },
-      "craxxxx": { "def": "Any achievement (Big or Small) is the activity of “Craxx”. In text, the number of suffix x’s denote the level of achievement" },
-      "dac": { "def": "Disciplinary Action Committee. Something that you don’t want, it’s a committee to decide the punishment for a person who breaks the rules." },
-      "dadda": { "def": "Dual Degree students" },
-      "ditch": { "def": "Like the literal meaning, it signifies dropping the old plan (and starting to work on a new one!)" },
-      "dosa": { "def": "Dean of Student Affairs. (Almost) Everything under the sun comes under his discretion." },
-      "enthu": { "def": "One of the Most famous words of IITB Lingo - Enthusiastic. Eg \"Kaun hai enthu\"" },
-      "farra": { "def": "FR. A grade you totally, desperately, insanely want to avoid" },
-      "fight": { "def": "Inspired from its literal sense - To try very hard for something. Eg \"Bahut fight hai\" \"Fight maar. Give up mat maar.\"" },
-      "freshie": { "def": "First Year student." },
-      "funda": { "def": "Very important tricks of the trade, usually passed on from the seniors to the juniors" },
-      "god": { "def": "as in Tu God hai (meaning, you are awesome, or you are The One)" },
-      "infi": { "def": "This word is used INFI (Okay, this is meta now :P) - Short for infinite. An overused prefix. e.g. infidayamax. (See infinite, daya, -max)" },
-      "insti": { "def": "Our Beloved Institute ❤. Yes, this one." },
-      "junta": { "def": "You want to address a group of people and don’t know how? No issues - call them junta (Fun Fact - Even some profs do :P )" },
-      "kat": { "def": "Lose out (esp. sarcastic usage). E.g. \"Kat raha hai be\" \"Kat le!\"" },
-      "lukkha": { "def": "To do some time-pass that takes you somewhere. Anywhere. On second thoughts, even nowhere. Especially Nowhere!" },
-      "macha": { "def": "often followed by any number of x’s (as in “MACHAXX!”, “MACHAXXXX!”, “MACHAXXXXXXXXX!”) – to infinitely crack something (See infinite. See craxx)" },
-      "matka": { "def": "MTech student (also, matki) or for any generaal PG (see Generaal). Not to be confused with dadda or daddi (See dadda)" },
-      "max": { "def": "also, maxx or maxxxx, superlative degree of anything, as in \"CRACKMAXX!\"" },
-      "mug": { "def": "To study or to pretend to study :P" },
-      "nightout": { "def": "A very intuitive word - avoiding sleep throughout a night in a bid to mug, watch a movie, or for nothing in particular. Lukkha is often cited as both the cause and effect of nightouts" },
-      "paf": { "def": "Short for Performing Arts Festival - A festival where all students put in huge amounts of effort for enacting plays (including making the sets themselves). Very widely known as “PAF GOD Hota hai” (See God)" },
-      "pain": { "def": "Anything bad (Literally anything) - Something that makes you give-up (See give-up)" },
-      "polt": { "def": "Politics. Also, poltu." },
-      "rg": { "def": "Short for ‘One who tries to improve his grades, taking unjust advantage of ‘Relative Grading’" },
+      "arbit": { "def": "arbitrary (यानी मनमाना) का छोटा रूप। जब आपको कहने के लिए कुछ और न सूझे, तब आप यह बोलते हैं।" },
+      "bandi": { "def": "सभी लड़कियों के लिए इस्तेमाल होने वाला शब्द, जो IITB में आमतौर पर एक दुर्लभ प्रजाति है" },
+      "chamka": { "def": "किसी भी चीज़ को समझ लेने को बताने के लिए इस्तेमाल होता है, चाहे वह कोई नया शब्द हो, कोई जोक हो या कोई अमूर्त अवधारणा" },
+      "craxxxx": { "def": "कोई भी उपलब्धि (बड़ी या छोटी) “Craxx” की गतिविधि है। लिखते समय, अंत में लगे x की संख्या उपलब्धि के स्तर को दर्शाती है" },
+      "dac": { "def": "Disciplinary Action Committee (अनुशासनात्मक कार्रवाई समिति)। एक ऐसी चीज़ जो आप कभी नहीं चाहेंगे; यह नियम तोड़ने वाले व्यक्ति की सज़ा तय करने वाली समिति है।" },
+      "dadda": { "def": "ड्यूअल डिग्री के छात्र" },
+      "ditch": { "def": "अपने शाब्दिक अर्थ की तरह, यह पुराने प्लान को छोड़ देने (और नया प्लान बनाना शुरू करने!) को दर्शाता है" },
+      "dosa": { "def": "Dean of Student Affairs। (लगभग) दुनिया की हर चीज़ उनके विवेकाधिकार में आती है।" },
+      "enthu": { "def": "IITB की शब्दावली के सबसे मशहूर शब्दों में से एक - Enthusiastic (उत्साही)। जैसे \"Kaun hai enthu\"" },
+      "farra": { "def": "FR। एक ऐसा ग्रेड जिससे आप पूरी तरह, बुरी तरह, बेतहाशा बचना चाहते हैं" },
+      "fight": { "def": "इसके शाब्दिक अर्थ से प्रेरित - किसी चीज़ के लिए बहुत कोशिश करना। जैसे \"Bahut fight hai\" \"Fight maar. Give up mat maar.\"" },
+      "freshie": { "def": "प्रथम वर्ष का छात्र।" },
+      "funda": { "def": "काम की बहुत ज़रूरी तरकीबें, जो आमतौर पर सीनियर्स से जूनियर्स तक पहुँचती हैं" },
+      "god": { "def": "जैसे Tu God hai (मतलब, तुम कमाल हो, या तुम ही The One हो)" },
+      "infi": { "def": "यह शब्द INFI इस्तेमाल होता है (ठीक है, अब यह मेटा हो गया :P) - infinite का छोटा रूप। एक बहुत ज़्यादा इस्तेमाल होने वाला उपसर्ग। जैसे infidayamax। (See infinite, daya, -max)" },
+      "insti": { "def": "हमारा प्यारा संस्थान ❤। हाँ, यही वाला।" },
+      "junta": { "def": "आप लोगों के एक समूह को संबोधित करना चाहते हैं और समझ नहीं आ रहा कैसे? कोई दिक्कत नहीं - उन्हें junta कहिए (मज़ेदार बात - कुछ प्रोफ़ेसर भी कहते हैं :P )" },
+      "kat": { "def": "पिछड़ जाना या मात खा जाना (खासकर व्यंग्य में)। जैसे \"Kat raha hai be\" \"Kat le!\"" },
+      "lukkha": { "def": "ऐसा टाइम-पास करना जो आपको कहीं ले जाए। कहीं भी। दोबारा सोचें तो, कहीं नहीं भी। खासकर कहीं नहीं!" },
+      "macha": { "def": "अक्सर आगे कितने भी x के साथ (जैसे “MACHAXX!”, “MACHAXXXX!”, “MACHAXXXXXXXXX!”) – किसी चीज़ को अनंत रूप से क्रैक कर देना (See infinite. See craxx)" },
+      "matka": { "def": "MTech का छात्र (matki भी) या किसी भी generaal PG के लिए (see Generaal)। dadda या daddi से भ्रमित न हों (See dadda)" },
+      "max": { "def": "maxx या maxxxx भी, किसी भी चीज़ की सर्वोच्च अवस्था, जैसे \"CRACKMAXX!\"" },
+      "mug": { "def": "पढ़ाई करना या पढ़ाई करने का दिखावा करना :P" },
+      "nightout": { "def": "एक बहुत सहज शब्द - mug करने, फ़िल्म देखने या यूँ ही बिना किसी खास वजह के पूरी रात नींद से बचना। Lukkha को अक्सर nightout का कारण और नतीजा दोनों माना जाता है" },
+      "paf": { "def": "Performing Arts Festival का छोटा रूप - एक उत्सव जिसमें सभी छात्र नाटक खेलने (सेट खुद बनाने समेत) में बहुत मेहनत झोंक देते हैं। “PAF GOD Hota hai” के नाम से बहुत मशहूर (See God)" },
+      "pain": { "def": "कोई भी बुरी चीज़ (सचमुच कुछ भी) - ऐसी चीज़ जो आपको हार मानने पर मजबूर कर दे (See give-up)" },
+      "polt": { "def": "राजनीति (Politics)। साथ ही, poltu।" },
+      "rg": { "def": "‘वह व्यक्ति जो ‘Relative Grading’ का अनुचित फ़ायदा उठाकर अपने ग्रेड सुधारने की कोशिश करता है’ का छोटा रूप" },
       "sac": { "def": "Student Activity Center" },
-      "scope": { "def": "A very counter intuitive word (No one knows how it got adopted in the lingo) - No chance in hell!" },
-      "sophie": { "def": "Sophomore or Second Year student." },
-      "sorryRahega": { "def": "jury still out on it being a verb or noun, it means something will not get done. Used stand alone or in conjunction with \"nahi ho payega\"" },
-      "valfi": { "def": "Valedictory Function. A time in April when the beans are spilled on each and everyone passing out." },
-      "yp": { "def": "Nothing to do with calls of nature. It’s actually short for the Y-Point gate. Your one-stop solution for everything from stationery, books, bicycles to hair-cuts" }
+      "scope": { "def": "एक बहुत ही उल्टा शब्द (किसी को नहीं पता यह lingo में कैसे आ गया) - कोई चांस ही नहीं!" },
+      "sophie": { "def": "Sophomore या द्वितीय वर्ष का छात्र।" },
+      "sorryRahega": { "def": "यह क्रिया है या संज्ञा, इस पर अभी फ़ैसला नहीं हुआ है; इसका मतलब है कि कोई काम नहीं होगा। अकेले या \"nahi ho payega\" के साथ इस्तेमाल होता है" },
+      "valfi": { "def": "Valedictory Function। अप्रैल का वह समय जब पास आउट हो रहे हर किसी के राज़ खुल जाते हैं।" },
+      "yp": { "def": "प्रकृति की पुकार से इसका कोई लेना-देना नहीं। यह दरअसल Y-Point गेट का छोटा रूप है। स्टेशनरी, किताबों, साइकिलों से लेकर बाल कटवाने तक, हर चीज़ का आपका वन-स्टॉप समाधान" }
     }
   },
   "internet": {
-    "title": "Internet Usage in IIT Bombay",
-    "quote": "“There’s life without the Internet? Really? Send me the link.”",
-    "intro": "The Internet is one of the first things you want to get sorted out once you are on campus, be it to upload your stories on Snapchat, Facebook and Instagram, or to get your lecture notes and books, and get down to studying. So how and where can I access the Internet?",
+    "title": "IIT बॉम्बे में इंटरनेट का इस्तेमाल",
+    "quote": "“क्या इंटरनेट के बिना भी ज़िंदगी होती है? सच में? मुझे लिंक भेजो।”",
+    "intro": "कैंपस पहुँचते ही सबसे पहले जिन चीज़ों को सुलझाना होता है, उनमें इंटरनेट भी है, चाहे वह Snapchat, Facebook और Instagram पर अपनी स्टोरी डालने के लिए हो, या अपने लेक्चर नोट्स और किताबें पाने और पढ़ाई में जुट जाने के लिए। तो मैं इंटरनेट कैसे और कहाँ इस्तेमाल कर सकता हूँ?",
     "wifi": {
-      "heading": "WiFi Access (recommended)",
-      "p1": "Almost all areas on campus, including hostels, the Library, and classrooms in the Lecture Hall Complex (LHs, LCs, and LTs), are equipped with high-speed WiFi. Students can connect using their LDAP ID and password.",
-      "p2": "Simply turn on your WiFi and connect to either IITB-Wireless or eduroam. Some devices may ask for an “anonymous identity” while connecting — this field can be left blank.",
-      "p3": "This WiFi system is the most convenient way to stay connected, offering seamless internet access without any physical cables.",
-      "p4": "For short-term visitors, the IITB-Guest WiFi network is available, which also requires LDAP authentication through a separate login portal.",
-      "configLead": "For Configuration Settings, follow this link:",
-      "configPath": "(CC IITB Website → How To’s → Wireless)"
+      "heading": "WiFi एक्सेस (अनुशंसित)",
+      "p1": "हॉस्टल, लाइब्रेरी और लेक्चर हॉल कॉम्प्लेक्स (LHs, LCs और LTs) की कक्षाओं सहित कैंपस के लगभग सभी इलाकों में हाई-स्पीड WiFi उपलब्ध है। छात्र अपनी LDAP ID और पासवर्ड से कनेक्ट कर सकते हैं।",
+      "p2": "बस अपना WiFi चालू करें और IITB-Wireless या eduroam से कनेक्ट करें। कनेक्ट करते समय कुछ डिवाइस “anonymous identity” माँग सकते हैं — इस फ़ील्ड को खाली छोड़ा जा सकता है।",
+      "p3": "यह WiFi सिस्टम जुड़े रहने का सबसे सुविधाजनक तरीका है, जो बिना किसी केबल के बाधारहित इंटरनेट देता है।",
+      "p4": "अल्पकालिक आगंतुकों के लिए IITB-Guest WiFi नेटवर्क उपलब्ध है, जिसमें भी एक अलग लॉगिन पोर्टल के ज़रिए LDAP प्रमाणीकरण ज़रूरी है।",
+      "configLead": "कॉन्फ़िगरेशन सेटिंग्स के लिए यह लिंक देखें:",
+      "configPath": "(CC IITB वेबसाइट → How To’s → Wireless)"
     },
     "lan": {
-      "heading": "Hostel LAN Access",
-      "connect": "All hostel rooms have a LAN Port which you can use to connect to the IIT Bombay network and to the Internet, provided you have a computer. Just hook your computer up to the LAN port with a cable, and you should be connected to the network. Once that’s done, to access internet, go to <internet/>, log in your LDAP ID (Roll number) and password, and you're good to go.",
-      "more": "For more details, please visit <cc/>."
+      "heading": "हॉस्टल LAN एक्सेस",
+      "connect": "हॉस्टल के सभी कमरों में एक LAN पोर्ट होता है, जिसका इस्तेमाल करके आप IIT बॉम्बे नेटवर्क और इंटरनेट से जुड़ सकते हैं, बशर्ते आपके पास कंप्यूटर हो। बस अपने कंप्यूटर को केबल से LAN पोर्ट में लगाएँ, और आप नेटवर्क से जुड़ जाएँगे। यह हो जाने के बाद, इंटरनेट इस्तेमाल करने के लिए <internet/> पर जाएँ, अपनी LDAP ID (रोल नंबर) और पासवर्ड से लॉग इन करें, और बस आप तैयार हैं।",
+      "more": "अधिक जानकारी के लिए कृपया <cc/> देखें।"
     },
     "other": {
-      "heading": "Other Hostel Facilities",
-      "body": "You can use the Hostel Computer Room for accessing the Internet. The Hostel Xerox shop owner also sometimes lets you surf the Internet for a small fee. Check with the respective shopkeeper for details."
+      "heading": "हॉस्टल की अन्य सुविधाएँ",
+      "body": "इंटरनेट इस्तेमाल करने के लिए आप हॉस्टल कंप्यूटर रूम का उपयोग कर सकते हैं। हॉस्टल की ज़ेरॉक्स दुकान का मालिक भी कभी-कभी थोड़े शुल्क पर आपको इंटरनेट चलाने देता है। जानकारी के लिए संबंधित दुकानदार से पूछ लें।"
     },
     "osl": {
       "heading": "OSL (Old Software Lab)",
-      "body": "The CS101 course labs will be held here. Apart from the few hours per week that you get as part of your lab timings, this lab is not accessible. It also closes after the last running lab course and is not accessible 24x7. Your lab timings would be just enough for you to finish your lab assignments. You will rarely have time to do anything apart from your CS assignment in the OSL."
+      "body": "CS101 कोर्स की लैब यहीं होंगी। आपकी लैब के समय के रूप में मिलने वाले प्रति सप्ताह कुछ घंटों को छोड़कर, यह लैब उपलब्ध नहीं होती। यह आखिरी चल रहे लैब कोर्स के बाद बंद भी हो जाती है और 24x7 उपलब्ध नहीं है। आपकी लैब का समय बस आपके लैब असाइनमेंट पूरे करने जितना ही होगा। OSL में आपको अपने CS असाइनमेंट के अलावा कुछ और करने का समय शायद ही मिलेगा।"
     },
     "deptLabs": {
-      "heading": "Department Software Labs",
-      "body": "Depending on which department you're in, you may have access to a mediocre to excellent computer lab facility. The NSL (New Software Lab) is the department lab of the Department of CSE. It is accessible 24X7 and is WiFi enabled. The Department of Mechanical Engineering also has a Software Lab that is accessible to all its students any time of the day or night. The Department labs are very good places to study as they are air-conditioned and quiet. Depending on your department, you may or may not have a WiFi network accessible to students. Some departments either have too few computers or irregular lab timings. So this option may not work for you if you happen to be among the unlucky ones. This option also has the disadvantage of being far away from campus."
+      "heading": "विभागीय सॉफ़्टवेयर लैब",
+      "body": "आप किस विभाग में हैं, इसके आधार पर आपको औसत से लेकर शानदार कंप्यूटर लैब सुविधा मिल सकती है। NSL (New Software Lab) CSE विभाग की विभागीय लैब है। यह 24X7 खुली रहती है और WiFi से युक्त है। मैकेनिकल इंजीनियरिंग विभाग की भी एक सॉफ़्टवेयर लैब है, जो उसके सभी छात्रों के लिए दिन-रात किसी भी समय खुली रहती है। विभागीय लैब पढ़ाई के लिए बहुत अच्छी जगहें हैं क्योंकि वे वातानुकूलित और शांत होती हैं। आपके विभाग के आधार पर, छात्रों के लिए WiFi नेटवर्क उपलब्ध हो भी सकता है और नहीं भी। कुछ विभागों में या तो कंप्यूटर बहुत कम हैं या लैब का समय अनियमित है। इसलिए अगर आप दुर्भाग्यशाली लोगों में से हैं तो यह विकल्प आपके काम न आए। इस विकल्प का एक नुकसान यह भी है कि यह कैंपस से काफ़ी दूर है।"
     },
     "library": {
-      "heading": "Library",
-      "body": "The entire library complex is WiFi enabled. There are also a few PCs distributed across the library. These are, however, intended to be used to look for books and you should refrain from using them for other purposes."
+      "heading": "लाइब्रेरी",
+      "body": "पूरा लाइब्रेरी परिसर WiFi से युक्त है। लाइब्रेरी में कुछ PC भी लगे हैं। हालाँकि, ये किताबें ढूँढने के लिए हैं और आपको इनका इस्तेमाल दूसरे कामों के लिए करने से बचना चाहिए।"
     }
   }
 }

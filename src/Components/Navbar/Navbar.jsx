@@ -125,6 +125,7 @@ const getDropdownItems = (section, closeMobileMenu, t) => {
       { text: "Curriculum", link: "/academics/curriculum" },
       { text: "Departments", link: "/academics/departments" },
       { text: "CPI Calculation", link: "/academics/cpi-calculation" },
+      { text: "Branch Change", link: "/academics/branch-change" },
       { text: "IDDDP", link: "/academics/idddp" },
       { text: "Semester-Exchange", link: "/academics/semester-exchange" },
     ],
