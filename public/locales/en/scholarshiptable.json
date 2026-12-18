@@ -1,0 +1,22 @@
+{
+  "columns": {
+    "incomeLimit": "Income Limit",
+    "women": "Women",
+    "others": "Others",
+    "scstWomen": "SC/ST Women",
+    "scstOthers": "SC/ST Others"
+  },
+  "rows": {
+    "upto1": "Income Upto Rs. 1L",
+    "from1to3": "Income above Rs. 1L to 3L",
+    "from3to5": "Income above Rs. 3L upto 5L"
+  },
+  "benefits": {
+    "tuition": "Exemption from tuition fees",
+    "mcm": "MCM Rs. {{amount}} per year",
+    "womenMerit": "Women merit scholarship Rs. 10,000 per year",
+    "messing": "Free messing",
+    "pocket": "Pocket allowance @ 500 p.m",
+    "hostelRent": "Hostel rent exempted"
+  }
+}

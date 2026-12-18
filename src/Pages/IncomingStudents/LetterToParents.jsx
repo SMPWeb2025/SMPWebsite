@@ -32,7 +32,7 @@ const LetterToParents = () => {
         <p className="mb-4">{t("text.20")}</p>
         <p className="mb-4">{t("text.21")}</p>
 
-        <p className="mb-4">{t("text.22")}</p>
+        {/* <p className="mb-4">{t("text.22")}</p> */}
         <p className="mb-4">{t("text.23")}</p>
         <p className="mb-4">{t("text.24")}</p>
 

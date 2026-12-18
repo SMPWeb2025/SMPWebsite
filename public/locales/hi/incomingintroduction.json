@@ -1,13 +1,13 @@
 {
-  "title": "Introduction",
-  "welcome": "Welcome to the website of Student Mentor Program, IIT Bombay!",
-  "intro": "The main aim of this website is to acquaint you with the different facets of this college which you might be curious about. We hope this will help in making the difficult choice ahead of you and give you some insight into the culture at IIT Bombay from a student's perspective!",
-  "aboutSMP": "We are the <bold>Student Mentor Programme</bold> (SMP), a programme within IIT Bombay, with the primary objective of enabling constructive and positive interaction, guidance and mentorship of junior students by senior students. We aim at providing a reliable and comprehensive support system to the student community to motivate them to excel in both academic and non-academic fields, and to make the most of their life at IIT Bombay.",
-  "exploreSections": "This website has a lot of carefully curated information that we believe is relevant to you. Take your time to go through the different sections, we've covered various aspects of <lifeLink>life at IITB</lifeLink> - from academics to <extraLink>extracurriculars</extraLink>.",
-  "whyIITBIntro": "Before you begin exploring, we urge you to visit the official website of IIT Bombay which covers important official information for prospective students:",
+  "title": "परिचय",
+  "welcome": "स्टूडेंट मेंटर प्रोग्राम, IIT बॉम्बे की वेबसाइट पर आपका स्वागत है!",
+  "intro": "इस वेबसाइट का मुख्य उद्देश्य आपको इस कॉलेज के उन अलग-अलग पहलुओं से परिचित कराना है जिनके बारे में आप जानने को उत्सुक होंगे। हमें उम्मीद है कि इससे आपके सामने खड़ा कठिन चुनाव करने में मदद मिलेगी और एक छात्र के नज़रिए से आपको IIT बॉम्बे की संस्कृति की झलक मिलेगी!",
+  "aboutSMP": "हम <bold>स्टूडेंट मेंटर प्रोग्राम</bold> (SMP) हैं, जो IIT बॉम्बे के भीतर एक कार्यक्रम है, जिसका मुख्य उद्देश्य वरिष्ठ छात्रों द्वारा कनिष्ठ छात्रों के साथ रचनात्मक और सकारात्मक संवाद, मार्गदर्शन और मेंटरशिप को संभव बनाना है। हमारा लक्ष्य छात्र समुदाय को एक भरोसेमंद और व्यापक सहायता व्यवस्था देना है, ताकि वे शैक्षणिक और गैर-शैक्षणिक दोनों क्षेत्रों में उत्कृष्टता हासिल करने के लिए प्रेरित हों और IIT बॉम्बे में अपने जीवन का भरपूर लाभ उठा सकें।",
+  "exploreSections": "इस वेबसाइट में बहुत सारी सोच-समझकर चुनी हुई जानकारी है, जो हमारे विचार से आपके काम की है। अलग-अलग सेक्शन देखने में अपना समय लें; हमने <lifeLink>IITB में जीवन</lifeLink> के कई पहलुओं को कवर किया है - पढ़ाई से लेकर <extraLink>एक्स्ट्रा-करिकुलर गतिविधियों</extraLink> तक।",
+  "whyIITBIntro": "खोजबीन शुरू करने से पहले, हम आपसे आग्रह करते हैं कि आप IIT बॉम्बे की आधिकारिक वेबसाइट देखें, जिसमें भावी छात्रों के लिए ज़रूरी आधिकारिक जानकारी दी गई है:",
   "whyIITBLinkText": "Why IITB?",
-  "contact": "We hope this website gives you some clarity. In case of any doubts or concerns, feel free to email us on <emailLink>smpcs2026@gmail.com</emailLink> and we will reply to you as soon as possible. Our team is always there to assist you and you can visit <pageLink>this page</pageLink> to access our contact information.",
-  "closing": "Happy exploring!",
-  "regards": "Warm Regards",
-  "coordinatorsTitle": "Overall Coordinators, Student Mentor Program, IIT Bombay"
+  "contact": "हमें उम्मीद है कि यह वेबसाइट आपको कुछ स्पष्टता देगी। किसी भी संदेह या चिंता की स्थिति में, बेझिझक हमें <emailLink>smpcs2026@gmail.com</emailLink> पर ईमेल करें और हम जल्द से जल्द आपको जवाब देंगे। हमारी टीम हमेशा आपकी सहायता के लिए मौजूद है, और हमारी संपर्क जानकारी पाने के लिए आप <pageLink>इस पेज</pageLink> पर जा सकते हैं।",
+  "closing": "खोजबीन का आनंद लें!",
+  "regards": "सादर",
+  "coordinatorsTitle": "ओवरऑल कोऑर्डिनेटर्स, स्टूडेंट मेंटर प्रोग्राम, IIT बॉम्बे"
 }

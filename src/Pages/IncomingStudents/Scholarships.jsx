@@ -1,7 +1,6 @@
 import Page from "../../Components/BlogPage/Page";
 import navData from "../sideNavData.json";
 import { useTranslation } from "react-i18next";
-import { Link } from "react-router-dom";
 import ScholarshipTable from "../../Components/ScholarshipTable/ScholarshipTable";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faFilePdf } from "@fortawesome/free-solid-svg-icons"
@@ -42,7 +41,7 @@ const Scholarships = () => {
         </p>
         <p className="mb-4">
             {t("text.24")} {" "}
-            <a href="mailto:acrscholarship@iitb.ac.in" target="_blank" className={linkClass}>acrscholarship@iitb.ac.in</a>
+            <a href="mailto:acrscholarship@iitb.ac.in" className={linkClass}>acrscholarship@iitb.ac.in</a>
         </p>
 
         <h2 className="text-xl font-bold mb-2">{t("text.27")}</h2>

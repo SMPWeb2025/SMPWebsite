@@ -1,36 +1,36 @@
 {
-  "title": "Accommodation Available",
-  "intro": "It is true that the guest houses at IIT Bombay are extremely pocket-friendly and are known for their cozy atmosphere, but booking needs to be done quite in advance as they are rarely available and the procedure for the same is also pretty long!",
+  "title": "उपलब्ध आवास",
+  "intro": "यह सच है कि IIT बॉम्बे के गेस्ट हाउस बेहद किफ़ायती हैं और अपने आरामदायक माहौल के लिए जाने जाते हैं, लेकिन बुकिंग काफ़ी पहले करनी पड़ती है क्योंकि ये बहुत कम उपलब्ध होते हैं, और इसकी प्रक्रिया भी काफ़ी लंबी है!",
   "parentNote": {
-      "label": "Note:",
-      "body": "For first year students coming to campus with their parents/guardians, guesthouse and hostel booking is <bold>not allowed</bold> during the orientation period. You are requested to find accommodation for your parents/family members/guardians off-campus during that time."
+    "label": "नोट:",
+    "body": "कैंपस में अपने माता-पिता/अभिभावकों के साथ आने वाले प्रथम वर्ष के छात्रों के लिए, ओरिएंटेशन अवधि के दौरान गेस्टहाउस और हॉस्टल की बुकिंग <bold>की अनुमति नहीं है</bold>। आपसे अनुरोध है कि उस दौरान अपने माता-पिता/परिवार के सदस्यों/अभिभावकों के ठहरने की व्यवस्था कैंपस के बाहर करें।"
   },
-  "batchNote": "For Incoming batch of UG 2026-27 (during the orientation period):",
-  "nearbyHeading": "Hotels/Guesthouses near the campus",
-  "nearbyIntro": "Here's a coveted list of hotels around the institute that are known for their good service and student-friendly rates. Check them out:",
-  "within6kmLabel": "(Within 6km of IIT Bombay)",
-  "within10kmLabel": "(Within 10km of IIT Bombay)",
+  "batchNote": "UG 2026-27 के नए बैच के लिए (ओरिएंटेशन अवधि के दौरान):",
+  "nearbyHeading": "कैंपस के पास होटल/गेस्टहाउस",
+  "nearbyIntro": "यह रही संस्थान के आसपास के उन होटलों की एक खास सूची, जो अपनी अच्छी सेवा और छात्रों के अनुकूल दरों के लिए जाने जाते हैं। इन्हें देखें:",
+  "within6kmLabel": "(IIT बॉम्बे से 6 किमी के भीतर)",
+  "within10kmLabel": "(IIT बॉम्बे से 10 किमी के भीतर)",
   "disclaimer": {
-    "label": "Disclaimer:",
-    "body": "This is not an official list or sponsored list released by IIT Bombay. It is something that students at IIT Bombay have collected over the years."
+    "label": "अस्वीकरण: ",
+    "body": "यह IIT बॉम्बे द्वारा जारी कोई आधिकारिक या प्रायोजित सूची नहीं है। यह वह सूची है जिसे IIT बॉम्बे के छात्रों ने वर्षों में इकट्ठा किया है।"
   },
-  "guestOptionsIntro": "There are quite a few options for guest accommodation in and around IIT Bombay:",
-  "firstYearAfterOrientation": "For first-year students (after orientations) and all other students:",
-  "guestHouseHeading": "IIT Bombay Guest House",
-  "bookingIntro": "If you are planning to book someone for an overnight stay at IIT, here's what you should know:",
-  "guestHouseCountLabel": "IIT Bombay has 2 Guest Houses :",
-  "jalVihar": "1) Jal Vihar (the Old Guest House)",
-  "vanVihar": "2) Van Vihar (the New Guest House)",
-  "roomDetails": "The rooms in both are equally luxurious with AC rooms, a TV, Internet Connection, attached Toilets et al. Rooms are for two but unless there is a rush, can be booked for one.",
-  "visitWebsite": "Please visit this website to access all information regarding the same:",
-  "roomBookingHeading": "Hostel Room Booking",
-  "limitedCapacityNote": "Since the Guest Houses have limited capacity and IIT Bombay hosts many dignitaries from time to time, rooms can also be booked in Hostels. However, in hostel rooms, you have to make arrangements for mattresses and other basic things on your own. Mattresses might be available for rent with the Hall Manager. We suggest you look around in your wing and you might find someone who can lend you extra mattresses if you plan on hosting someone here.",
-  "chargesHeading": "Charges",
-  "chargesBody": "The charges for the room (without mattress) per night for parents are Rs. 100/- while for other guests are Rs. 300/-",
-  "bookingHeading": "Booking",
-  "bookingBody": "For booking, forms are available with the Hostel Coordinating Unit (HCU) in the Main Building (MB) or you may email hcu.office@iitb.ac.in . Take the copy of the approved form from the HCU to the Hall Manager of the allotted hostel and you are done. You may later collect the key from the Hall Manager office a day prior to the arrival of guests. In emergency situations also, guests can stay in the hostel rooms after entry in the Guest Register kept with the security at hostel entrance. The formalities can be completed on the next working day.",
+  "guestOptionsIntro": "IIT बॉम्बे में और उसके आसपास मेहमानों के ठहरने के कई विकल्प हैं:",
+  "firstYearAfterOrientation": "प्रथम वर्ष के छात्रों (ओरिएंटेशन के बाद) और अन्य सभी छात्रों के लिए:",
+  "guestHouseHeading": "IIT बॉम्बे गेस्ट हाउस",
+  "bookingIntro": "अगर आप IIT में किसी के रात भर ठहरने की बुकिंग कराने की योजना बना रहे हैं, तो आपको ये बातें पता होनी चाहिए:",
+  "guestHouseCountLabel": "IIT बॉम्बे में 2 गेस्ट हाउस हैं :",
+  "jalVihar": "1) Jal Vihar (पुराना गेस्ट हाउस)",
+  "vanVihar": "2) Van Vihar (नया गेस्ट हाउस)",
+  "roomDetails": "दोनों में कमरे समान रूप से आलीशान हैं, जिनमें AC, टीवी, इंटरनेट कनेक्शन, अटैच्ड टॉयलेट आदि हैं। कमरे दो लोगों के लिए हैं, लेकिन भीड़ न होने पर एक व्यक्ति के लिए भी बुक किए जा सकते हैं।",
+  "visitWebsite": "इस बारे में सारी जानकारी पाने के लिए कृपया इस वेबसाइट पर जाएँ:",
+  "roomBookingHeading": "हॉस्टल कमरे की बुकिंग",
+  "limitedCapacityNote": "चूँकि गेस्ट हाउस की क्षमता सीमित है और IIT बॉम्बे में समय-समय पर कई गणमान्य अतिथि आते रहते हैं, इसलिए हॉस्टलों में भी कमरे बुक किए जा सकते हैं। हालाँकि, हॉस्टल के कमरों में गद्दों और अन्य बुनियादी चीज़ों की व्यवस्था आपको खुद करनी होती है। हॉल मैनेजर के पास गद्दे किराए पर मिल सकते हैं। अगर आप यहाँ किसी को ठहराने की योजना बना रहे हैं, तो हम सलाह देते हैं कि अपने विंग में पूछ लें, शायद कोई आपको अतिरिक्त गद्दे उधार दे दे।",
+  "chargesHeading": "शुल्क",
+  "chargesBody": "माता-पिता के लिए कमरे का (गद्दे के बिना) प्रति रात का शुल्क Rs. 100/- है, जबकि अन्य मेहमानों के लिए Rs. 300/- है।",
+  "bookingHeading": "बुकिंग",
+  "bookingBody": "बुकिंग के लिए फ़ॉर्म मेन बिल्डिंग (MB) में हॉस्टल कोऑर्डिनेटिंग यूनिट (HCU) के पास उपलब्ध हैं, या आप hcu.office@iitb.ac.in पर ईमेल कर सकते हैं। HCU से स्वीकृत फ़ॉर्म की प्रति आवंटित हॉस्टल के हॉल मैनेजर के पास ले जाएँ और आपका काम हो गया। इसके बाद आप मेहमानों के आने से एक दिन पहले हॉल मैनेजर कार्यालय से चाबी ले सकते हैं। आपातकालीन स्थितियों में भी, हॉस्टल के प्रवेश द्वार पर सुरक्षा के पास रखे गेस्ट रजिस्टर में प्रविष्टि के बाद मेहमान हॉस्टल के कमरों में ठहर सकते हैं। औपचारिकताएँ अगले कार्यदिवस पर पूरी की जा सकती हैं।",
   "officeHoursNote": {
-    "label": "Note:",
-    "body": "The HCU or Hall Manager office is open from 9am to 5pm (with lunch break from 12-2pm) except on weekends and holidays. On Saturdays, the office is usually open in the first half. Plan accordingly. During the orientation period, neither of these might be available due to rush. It is advisable to make alternate arrangements."
+    "label": "नोट:",
+    "body": "HCU या हॉल मैनेजर कार्यालय सप्ताहांत और छुट्टियों को छोड़कर सुबह 9 बजे से शाम 5 बजे तक (दोपहर 12-2 बजे के लंच ब्रेक के साथ) खुला रहता है। शनिवार को कार्यालय आमतौर पर पहले हिस्से में खुला रहता है। उसी के अनुसार योजना बनाएँ। ओरिएंटेशन अवधि के दौरान भीड़ के कारण हो सकता है कि इनमें से कोई भी उपलब्ध न हो। वैकल्पिक व्यवस्था कर लेना बेहतर है।"
   }
 }
