@@ -3,6 +3,11 @@ import { initReactI18next } from 'react-i18next';
 import HttpBackend from 'i18next-http-backend';
 import LanguageDetector from 'i18next-browser-languagedetector';
 
+const setHtmlLang = (lng) => {
+  document.documentElement.lang = (lng || "en").split("-")[0];
+};
+i18n.on("languageChanged", setHtmlLang);
+
 i18n
   // loads translation JSON files from /public/locales/{lng}/{ns}.json over http,
   // lazily, only for the language/namespace actually needed

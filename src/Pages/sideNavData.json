@@ -26,7 +26,7 @@
         {"link": "incoming-students/introduction", "name": "Introduction"},
         {"link": "incoming-students/onboarding", "name": "Onboarding"},
         {"link": "incoming-students/things-to-bring", "name": "Things to bring"},
-        {"link": "incoming-students/accomodation", "name": "Accomodation"},
+        {"link": "incoming-students/accomodation", "name": "Accommodation"},
         {"link": "incoming-students/scholarships", "name": "Scholarships"},
         {"link": "incoming-students/fee-structure", "name": "Fee Structure"},
         {"link": "incoming-students/letter-to-parents", "name": "Letter to parents"}

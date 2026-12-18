@@ -158,7 +158,7 @@ export const teamData = [
     {
         "designation": "IDC DAMPC",
         "name": "Yuva Gharat",
-        "link": "",
+        "link": "/team_images 2026-27/Yuva_Gharat.webp",
         "caption": ""
     },
     {

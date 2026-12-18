@@ -4,7 +4,7 @@ import { Link, useLocation } from "react-router-dom";
 import Announcements from "../Annoucements/Announcements";
 import { useTranslation } from "react-i18next";
 
-const Page = ({ content, contentHi, sidebar, sideHeading }) => {
+const Page = ({ content, sidebar, sideHeading }) => {
   const location = useLocation();
   const { t } = useTranslation('common');
 

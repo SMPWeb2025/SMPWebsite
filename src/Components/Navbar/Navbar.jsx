@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import "./navbar.css";
 import logo from "./logo.svg";
 import { Link } from "react-router-dom";
@@ -58,24 +58,8 @@ const Navbar = () => {
         </Link>
 
         <div className="navbar-right-controls">
-          {/* <div className="lang-toggle">
-            <button
-              className={`lang-btn ${language === "en" ? "active" : ""}`}
-              onClick={() => language !== "en" && toggleLanguage()}
-              aria-label="Switch to English"
-            >
-              EN
-            </button>
-            <button
-              className={`lang-btn ${language === "hi" ? "active" : ""}`}
-              onClick={() => language !== "hi" && toggleLanguage()}
-              aria-label="Switch to Hindi"
-            >
-              हिं
-            </button>
-          </div> */}
           <LanguageSwitcher />
-          <button className="hamburger" onClick={toggleMobile}>
+          <button className="hamburger" onClick={toggleMobile} aria-label="Menu" aria-expanded={mobileOpen}>
             ☰
           </button>
         </div>
@@ -140,7 +124,7 @@ const getDropdownItems = (section, closeMobileMenu, t) => {
       { text: "Introduction", link: "/incoming-students/introduction" },
       { text: "Onboarding", link: "/incoming-students/onboarding" },
       { text: "Things to bring", link: "/incoming-students/things-to-bring" },
-      { text: "Accomodation", link: "/incoming-students/accomodation" },
+      { text: "Accommodation", link: "/incoming-students/accomodation" },
       { text: "Scholarships", link: "/incoming-students/scholarships" },
       { text: "Fee Structure", link: "/incoming-students/fee-structure" },
       { text: "Letter To Parents", link: "/incoming-students/letter-to-parents" },

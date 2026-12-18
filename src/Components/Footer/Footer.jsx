@@ -89,8 +89,8 @@ function Footer() {
                   </Link>
                 </li>
                 <li className="nav-item mb-2">
-                  <Link to="/incoming-students/accomodation" className="nav-link p-0 ">
-                    {t("Accomodation", { defaultValue: "Accomodation" })}
+                  <Link to="/incoming-students/accommodation" className="nav-link p-0 ">
+                    {t("Accommodation", { defaultValue: "Accommodation" })}
                   </Link>
                 </li>
                 <li className="nav-item mb-2">

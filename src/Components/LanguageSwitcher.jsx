@@ -1,31 +1,56 @@
-import { useTranslation } from 'react-i18next';
+import { useTranslation } from "react-i18next";
 
-// Drop this in the navbar wherever the old toggle used to be.
-// i18next-browser-languagedetector + the 'caches: localStorage' setting
-// in i18n.js means the choice persists across page loads automatically -
-// no extra code needed for that part.
+// Add a language by adding one entry here (e.g. { code: "mr", label: "मरा", name: "मराठी" }).
+// The sliding thumb and grid adapt automatically to the number of entries.
+const LANGS = [
+  { code: "en", label: "EN", name: "English" },
+  { code: "hi", label: "हिं", name: "हिन्दी" },
+];
+
 const LanguageSwitcher = () => {
   const { i18n } = useTranslation();
 
-  const changeLanguage = (lng) => {
-    i18n.changeLanguage(lng);
-  };
+  // resolvedLanguage can be "en"/"hi"; language can be "en-US" before resolving.
+  const current = (i18n.resolvedLanguage || i18n.language || "en").split("-")[0];
+  const activeIndex = Math.max(
+    0,
+    LANGS.findIndex((l) => l.code === current)
+  );
 
   return (
-    <div className="flex gap-2 items-center">
-      <button
-        onClick={() => changeLanguage('en')}
-        className={`px-2 py-1 rounded text-sm text-white ${i18n.language === 'en' ? 'font-bold underline' : ''}`}
-      >
-        EN
-      </button>
-      <button
-        onClick={() => changeLanguage('hi')}
-        className={`px-2 py-1 rounded text-sm text-white ${i18n.language === 'hi' ? 'font-bold underline' : ''}`}
-      >
-        हि
-      </button>
-      {/* add another button here later for the second language, e.g. 'mr' */}
+    <div
+      role="group"
+      aria-label="Language"
+      className="relative grid rounded-full bg-white/10 p-1 ring-1 ring-white/25"
+      style={{ gridTemplateColumns: `repeat(${LANGS.length}, 1fr)` }}
+    >
+      {/* sliding thumb */}
+      <span
+        aria-hidden="true"
+        className="absolute top-1 bottom-1 left-1 rounded-full bg-amber-400 shadow-md transition-transform duration-300 ease-out motion-reduce:transition-none"
+        style={{
+          width: `calc((100% - 0.5rem) / ${LANGS.length})`,
+          transform: `translateX(${activeIndex * 100}%)`,
+        }}
+      />
+      {LANGS.map(({ code, label, name }) => {
+        const active = code === current;
+        return (
+          <button
+            key={code}
+            type="button"
+            lang={code}
+            aria-label={name}
+            aria-pressed={active}
+            onClick={() => i18n.changeLanguage(code)}
+            className={`relative z-10 cursor-pointer rounded-full px-3 py-1 text-sm font-semibold transition-colors duration-300 motion-reduce:transition-none ${
+              active ? "text-[#1a2a4e]" : "text-white/80 hover:text-white"
+            }`}
+          >
+            {label}
+          </button>
+        );
+      })}
     </div>
   );
 };
