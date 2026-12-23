@@ -1,0 +1,16 @@
+{
+  "title": "महत्वपूर्ण तिथियाँ",
+  "rows": {
+    "jeeResults": { "event": "JEE Advanced (2026) के नतीजे", "date": "1 जून 2026" },
+    "josaaStart": { "event": "JoSAA रजिस्ट्रेशन/चॉइस फिलिंग की शुरुआत", "date": "2 जून 2026" },
+    "seatAllotment": { "event": "सीट आवंटन की संभावित शुरुआत", "date": "13 जून 2026" },
+    "hostelCheckin": { "event": "छात्रों के लिए हॉस्टल चेक-इन", "date": "20 जुलाई 2026 (सोमवार), सुबह 09:00 बजे से" },
+    "reporting": { "event": "रिपोर्टिंग की तारीख (IITB के लिए)", "date": "20 जुलाई 2026" },
+    "orientationReporting": { "event": "ओरिएंटेशन रिपोर्टिंग (IITB के लिए)", "date": "21 जुलाई 2026, सुबह 08:30 बजे" },
+    "orientationWeek": { "event": "ओरिएंटेशन वीक (IITB के लिए)", "date": "21 जुलाई 2026 (मंगलवार) से 25 जुलाई 2026 (शनिवार) तक" },
+    "instructionsBegin": { "event": "कक्षाओं की शुरुआत (IITB के लिए)", "date": "27 जुलाई 2026" }
+  },
+  "sources": "स्रोत",
+  "jeeLink": "JEE Advanced की वेबसाइट",
+  "calendarLink": "IITB एकेडमिक कैलेंडर"
+}
