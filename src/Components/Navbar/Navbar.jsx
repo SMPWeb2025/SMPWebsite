@@ -1,15 +1,15 @@
-import React, { useState, useEffect } from "react";
+import { useState, useEffect } from "react";
 import "./navbar.css";
 import logo from "./logo.svg";
 import { Link } from "react-router-dom";
-import { useLanguage } from "../../context/LanguageContext";
-import { sectionTranslations, dropdownTranslations } from "../../translations/navTranslations";
+import LanguageSwitcher from '../LanguageSwitcher';
+import { useTranslation } from "react-i18next";
 
 const Navbar = () => {
   const [dropdown, setDropdown] = useState(null);
   const [scrolled, setScrolled] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const { language } = useLanguage();
+  const { t } = useTranslation("common");
 
   useEffect(() => {
     const handleScroll = () => {
@@ -41,7 +41,7 @@ const Navbar = () => {
   };
 
   const displaySection = (section) =>
-    language === "hi" ? sectionTranslations[section] || section : section;
+    t(section, { defaultValue: section });
 
   return (
     <div className={`navbarsmp ${scrolled ? "scrolled" : ""}`}>
@@ -58,23 +58,8 @@ const Navbar = () => {
         </Link>
 
         <div className="navbar-right-controls">
-          {/* <div className="lang-toggle">
-            <button
-              className={`lang-btn ${language === "en" ? "active" : ""}`}
-              onClick={() => language !== "en" && toggleLanguage()}
-              aria-label="Switch to English"
-            >
-              EN
-            </button>
-            <button
-              className={`lang-btn ${language === "hi" ? "active" : ""}`}
-              onClick={() => language !== "hi" && toggleLanguage()}
-              aria-label="Switch to Hindi"
-            >
-              हिं
-            </button>
-          </div> */}
-          <button className="hamburger" onClick={toggleMobile}>
+          <LanguageSwitcher />
+          <button className="hamburger" onClick={toggleMobile} aria-label="Menu" aria-expanded={mobileOpen}>
             ☰
           </button>
         </div>
@@ -100,7 +85,7 @@ const Navbar = () => {
             {displaySection(section)}
             {dropdown === section && (
               <div className="dropdownMenu">
-                {getDropdownItems(section, () => setMobileOpen(false), language)}
+                {getDropdownItems(section, () => setMobileOpen(false), t)}
               </div>
             )}
           </div>
@@ -110,7 +95,7 @@ const Navbar = () => {
   );
 };
 
-const getDropdownItems = (section, closeMobileMenu, language) => {
+const getDropdownItems = (section, closeMobileMenu, t) => {
   const items = {
     "About Us": [
       { text: "Our Objective", link: "/about/our-objective" },
@@ -124,6 +109,7 @@ const getDropdownItems = (section, closeMobileMenu, language) => {
       { text: "Curriculum", link: "/academics/curriculum" },
       { text: "Departments", link: "/academics/departments" },
       { text: "CPI Calculation", link: "/academics/cpi-calculation" },
+      { text: "Branch Change", link: "/academics/branch-change" },
       { text: "IDDDP", link: "/academics/idddp" },
       { text: "Semester-Exchange", link: "/academics/semester-exchange" },
     ],
@@ -138,7 +124,7 @@ const getDropdownItems = (section, closeMobileMenu, language) => {
       { text: "Introduction", link: "/incoming-students/introduction" },
       { text: "Onboarding", link: "/incoming-students/onboarding" },
       { text: "Things to bring", link: "/incoming-students/things-to-bring" },
-      { text: "Accomodation", link: "/incoming-students/accomodation" },
+      { text: "Accommodation", link: "/incoming-students/accomodation" },
       { text: "Scholarships", link: "/incoming-students/scholarships" },
       { text: "Fee Structure", link: "/incoming-students/fee-structure" },
       { text: "Letter To Parents", link: "/incoming-students/letter-to-parents" },
@@ -152,10 +138,7 @@ const getDropdownItems = (section, closeMobileMenu, language) => {
   };
 
   return items[section].map(({ text, link }, i) => {
-    const displayText =
-      language === "hi"
-        ? dropdownTranslations[section]?.[text] || text
-        : text;
+    const displayText = t(text, { defaultValue: text });
     return (
       <Link
         to={link}

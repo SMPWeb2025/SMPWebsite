@@ -1,0 +1,117 @@
+{
+  "title": "Hostel Culture",
+  "allocation": {
+    "heading": "Hostel Allocation",
+    "intro": "Room allotment for first year students will be done in following manner this year :",
+    "boys": "For Boys – Students will be allotted either Hostel 15 or Hostel 16.",
+    "girls": "For Girls – A separate wing of Hostel 16 (Hostel 16C) is allotted to girls.",
+    "structure": "Hostel structure: On each floor, there are three subsections (called wings) – each wing has 6 rooms, each of which will be shared by 2 students.",
+    "roomTime": "You get the room right when you reach IIT Bombay (on the day of registrations i.e. 20th July 2026), after arriving and noting down your details in the hostel warden’s office."
+  },
+  "amenities": {
+    "heading": "Basic Amenities",
+    "body": "Each room has a pair of beds, tables, chairs, ceiling fans, tube lights, cupboards and are equipped with 24x7 high speed internet connectivity. There are 2 washrooms per 6 rooms with 24x7 running water (both hot and cold). Each Hostel has a mess (dining hall), a computer room, a gym, a TV, sports grounds and indoor games like Table Tennis, Carrom, Chess, the equipment for which can be availed against your ID Card. Also, stationery and xerox shops are present in Hostel 15 and 16 for fulfilling basic requirements."
+  },
+  "roomChange": {
+    "heading": "Hostel/Room Change",
+    "body": "The procedure of shifting rooms basically goes through the warden of the hostel through a written application citing the reasons for the change. It will be a great experience to have a new person as a roommate which will eventually help you in making new friends which you'll cherish for your life. Though, definitely if both of you agree, it will make things easier."
+  },
+  "visitors": {
+    "heading": "Rules for visitors",
+    "body": "Parents are not allowed to stay in the hostels without prior permission from the Hostel Coordinating Unit (HCU). Till 10 PM, female visitors to boys hostels and boys wings and male visitors to girls hostel and girls wing in Hostel 16 are allowed, after entering details in a register kept with the security at the hostel entrance and after depositing the host's I-Card. After 10PM, entry is restricted only to the common areas — Mess, Lounge and Canteen."
+  },
+  "activities": {
+    "heading": "Hostel Activities",
+    "body": "There are a plethora of activities that go around in the hostel which makes life fun. Lot of intra hostel events and competitions (among your hostel inmates) or practice for inter hostel (with other hostels) competitions in sports and cultural activities take place all year round. Also, a variety of festivals like Lohri, Holi, Ganesh Chaturthi, Janmashtami, Dussehra, Diwali etc. are celebrated in the hostels, along with flag hoisting on Republic Day and Independence Day, keeping the atmosphere in the hostels vibrant and full of life all year round. Do participate in whatever interests you, of course after having devoted enough time to academics. It helps in breaking the ice and socializing with your batchmates and seniors."
+  },
+  "council": {
+    "heading": "Hostel Council",
+    "body": "The hostel council is divided into Cultural (Cult), Maintenance (Maint), Mess and Sports. Each of these councils is headed by Hostel Councillors (or Cos - generally third year students or thirdies) with Hostel Secretaries (Secys - second year students or sophies) assisting them in the administration of the hostels. All cultural programs and activities are the responsibility of the Cult Council; likewise all sports events are managed by the Sports Council. The Mess Council looks after mess and canteen while the Maint Council ensures proper working of the common areas and the hostel maintenance. All the councils are supervised by the Hostel General Secretary (GSec - a fourthie or fifthie = big daddies). To oversee hostel funds and the Student Council, every hostel has a Hall Manager and a Warden and to assist them, there are Warden Nominees. Every hostel also has an Alumni Secretary to maintain cordial relations with the hostel alumni. Computer Secretary (Comp Secy) takes care of the Computer Room and Internet connection problems while Technical Secretary (Tech Secy) manages the Technical Events at hostel and institute level. More details on the specific functions of each council member would be conveyed to you once you reach here."
+  },
+  "spirit": {
+    "heading": "Hostel Spirit and Wing Culture",
+    "body": "This is the best part of the whole year. With time, all hostel residents become part of one big family. For nothing else but the sense of belonging, you are expected to support and cheer for your hostel and other residents in inter hostel events (this includes hooting for your hostel during the freshman orientation programmes for various clubs, of which you will come to know in due time :P). Blocks of some 10-15 rooms constitute a wing in each hostel and your wingmates (wingies) will be your immediate support group in more ways than one. We cherish the time we have spent with our wingies and we hope you do so too. Your wingies might be people from very diverse backgrounds but do not let that hinder interaction in any way. In fact, use it to your advantage. You would go with your wingies on intra hostel volley and cricket matches, treats (birthdays, crack acads, mentor's placement et al), treks, tours, hang-outs etc all the time. At the same time, socialize with other hostelers - batchmates and seniors alike - all the time. Also, ragging, simply, is a strict no no! Strict actions (expulsion from IITB) are taken against those found guilty."
+  },
+  "lingo": {
+    "title": "Lingo",
+    "pos": {
+      "adj": "adj",
+      "noun": "noun",
+      "verb": "verb",
+      "excl": "excl.",
+      "verbNoun": "verb, also noun",
+      "adjSuffix": "adj. - suff."
+    },
+    "entries": {
+      "arbit": { "def": "Short for arbitrary. Something you say when you can’t think of anything else to say." },
+      "bandi": { "def": "A word used for all girls, which is generally a rare species in IITB" },
+      "chamka": { "def": "Used to specify understanding anything be it a new word, a joke or any abstract concept" },
+      "craxxxx": { "def": "Any achievement (Big or Small) is the activity of “Craxx”. In text, the number of suffix x’s denote the level of achievement" },
+      "dac": { "def": "Disciplinary Action Committee. Something that you don’t want, it’s a committee to decide the punishment for a person who breaks the rules." },
+      "dadda": { "def": "Dual Degree students" },
+      "ditch": { "def": "Like the literal meaning, it signifies dropping the old plan (and starting to work on a new one!)" },
+      "dosa": { "def": "Dean of Student Affairs. (Almost) Everything under the sun comes under his discretion." },
+      "enthu": { "def": "One of the Most famous words of IITB Lingo - Enthusiastic. Eg \"Kaun hai enthu\"" },
+      "farra": { "def": "FR. A grade you totally, desperately, insanely want to avoid" },
+      "fight": { "def": "Inspired from its literal sense - To try very hard for something. Eg \"Bahut fight hai\" \"Fight maar. Give up mat maar.\"" },
+      "freshie": { "def": "First Year student." },
+      "funda": { "def": "Very important tricks of the trade, usually passed on from the seniors to the juniors" },
+      "god": { "def": "as in Tu God hai (meaning, you are awesome, or you are The One)" },
+      "infi": { "def": "This word is used INFI (Okay, this is meta now :P) - Short for infinite. An overused prefix. e.g. infidayamax. (See infinite, daya, -max)" },
+      "insti": { "def": "Our Beloved Institute ❤. Yes, this one." },
+      "junta": { "def": "You want to address a group of people and don’t know how? No issues - call them junta (Fun Fact - Even some profs do :P )" },
+      "kat": { "def": "Lose out (esp. sarcastic usage). E.g. \"Kat raha hai be\" \"Kat le!\"" },
+      "lukkha": { "def": "To do some time-pass that takes you somewhere. Anywhere. On second thoughts, even nowhere. Especially Nowhere!" },
+      "macha": { "def": "often followed by any number of x’s (as in “MACHAXX!”, “MACHAXXXX!”, “MACHAXXXXXXXXX!”) – to infinitely crack something (See infinite. See craxx)" },
+      "matka": { "def": "MTech student (also, matki) or for any generaal PG (see Generaal). Not to be confused with dadda or daddi (See dadda)" },
+      "max": { "def": "also, maxx or maxxxx, superlative degree of anything, as in \"CRACKMAXX!\"" },
+      "mug": { "def": "To study or to pretend to study :P" },
+      "nightout": { "def": "A very intuitive word - avoiding sleep throughout a night in a bid to mug, watch a movie, or for nothing in particular. Lukkha is often cited as both the cause and effect of nightouts" },
+      "paf": { "def": "Short for Performing Arts Festival - A festival where all students put in huge amounts of effort for enacting plays (including making the sets themselves). Very widely known as “PAF GOD Hota hai” (See God)" },
+      "pain": { "def": "Anything bad (Literally anything) - Something that makes you give-up (See give-up)" },
+      "polt": { "def": "Politics. Also, poltu." },
+      "rg": { "def": "Short for ‘One who tries to improve his grades, taking unjust advantage of ‘Relative Grading’" },
+      "sac": { "def": "Student Activity Center" },
+      "scope": { "def": "A very counter intuitive word (No one knows how it got adopted in the lingo) - No chance in hell!" },
+      "sophie": { "def": "Sophomore or Second Year student." },
+      "sorryRahega": { "def": "jury still out on it being a verb or noun, it means something will not get done. Used stand alone or in conjunction with \"nahi ho payega\"" },
+      "valfi": { "def": "Valedictory Function. A time in April when the beans are spilled on each and everyone passing out." },
+      "yp": { "def": "Nothing to do with calls of nature. It’s actually short for the Y-Point gate. Your one-stop solution for everything from stationery, books, bicycles to hair-cuts" }
+    }
+  },
+  "internet": {
+    "title": "Internet Usage in IIT Bombay",
+    "quote": "“There’s life without the Internet? Really? Send me the link.”",
+    "intro": "The Internet is one of the first things you want to get sorted out once you are on campus, be it to upload your stories on Snapchat, Facebook and Instagram, or to get your lecture notes and books, and get down to studying. So how and where can I access the Internet?",
+    "wifi": {
+      "heading": "WiFi Access (recommended)",
+      "p1": "Almost all areas on campus, including hostels, the Library, and classrooms in the Lecture Hall Complex (LHs, LCs, and LTs), are equipped with high-speed WiFi. Students can connect using their LDAP ID and password.",
+      "p2": "Simply turn on your WiFi and connect to either IITB-Wireless or eduroam. Some devices may ask for an “anonymous identity” while connecting — this field can be left blank.",
+      "p3": "This WiFi system is the most convenient way to stay connected, offering seamless internet access without any physical cables.",
+      "p4": "For short-term visitors, the IITB-Guest WiFi network is available, which also requires LDAP authentication through a separate login portal.",
+      "configLead": "For Configuration Settings, follow this link:",
+      "configPath": "(CC IITB Website → How To’s → Wireless)"
+    },
+    "lan": {
+      "heading": "Hostel LAN Access",
+      "connect": "All hostel rooms have a LAN Port which you can use to connect to the IIT Bombay network and to the Internet, provided you have a computer. Just hook your computer up to the LAN port with a cable, and you should be connected to the network. Once that’s done, to access internet, go to <internet/>, log in your LDAP ID (Roll number) and password, and you're good to go.",
+      "more": "For more details, please visit <cc/>."
+    },
+    "other": {
+      "heading": "Other Hostel Facilities",
+      "body": "You can use the Hostel Computer Room for accessing the Internet. The Hostel Xerox shop owner also sometimes lets you surf the Internet for a small fee. Check with the respective shopkeeper for details."
+    },
+    "osl": {
+      "heading": "OSL (Old Software Lab)",
+      "body": "The CS101 course labs will be held here. Apart from the few hours per week that you get as part of your lab timings, this lab is not accessible. It also closes after the last running lab course and is not accessible 24x7. Your lab timings would be just enough for you to finish your lab assignments. You will rarely have time to do anything apart from your CS assignment in the OSL."
+    },
+    "deptLabs": {
+      "heading": "Department Software Labs",
+      "body": "Depending on which department you're in, you may have access to a mediocre to excellent computer lab facility. The NSL (New Software Lab) is the department lab of the Department of CSE. It is accessible 24X7 and is WiFi enabled. The Department of Mechanical Engineering also has a Software Lab that is accessible to all its students any time of the day or night. The Department labs are very good places to study as they are air-conditioned and quiet. Depending on your department, you may or may not have a WiFi network accessible to students. Some departments either have too few computers or irregular lab timings. So this option may not work for you if you happen to be among the unlucky ones. This option also has the disadvantage of being far away from campus."
+    },
+    "library": {
+      "heading": "Library",
+      "body": "The entire library complex is WiFi enabled. There are also a few PCs distributed across the library. These are, however, intended to be used to look for books and you should refrain from using them for other purposes."
+    }
+  }
+}

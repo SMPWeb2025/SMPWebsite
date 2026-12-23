@@ -1,0 +1,36 @@
+{
+  "title": "In & Around the Campus",
+  "introduction": "Throughout your course here in IITB you might need various stuff from everyday items like toothpaste and soap to books for subjects. It is a good idea to familiarize yourself with the various shops and places within the campus and outside it.",
+  "books": {
+    "heading": "Books",
+    "body": "For buying books, we have a shop called <bookworld>Book World</bookworld> on campus in the <gulmoharbuilding>Gulmohar Building</gulmoharbuilding> where you can get discounts on course-related books. Alternatively, the \"<popularbookstore>Popular Book Store</popularbookstore>\" at <ypgate>YP Gate</ypgate>, or <jayambe>Jay Ambe</jayambe> bookshop near <maingate>Main Gate</maingate> also accept books back at half price at semester end."
+  },
+  "dailyNeeds": {
+    "heading": "Daily needs",
+    "body": "For basic amenities, go to the hostel <xerox>Xerox</xerox> shop or the <hostelshops>Hostel 12/18</hostelshops> shops. The <ypmarket>YP market</ypmarket> has a post office, dry cleaner, tailor and barber. Quick commerce apps like <zepto>Zepto</zepto>, <blinkit>Blinkit</blinkit>, and <instamart>Instamart</instamart> deliver essentials straight to your hostel within minutes."
+  },
+  "banks": {
+    "heading": "Banks and ATMs",
+    "body": "Two major banks operate inside <iitb>IITB</iitb>: <canarabank>Canara Bank</canarabank> (<gulmoharbuilding>Gulmohar Building</gulmoharbuilding>) and <sbi>SBI</sbi>. On orientation day, both banks set up temporary stalls in the lecture hall complex for account opening with debit cards provided on the spot."
+  },
+  "restaurants": {
+    "heading": "Restaurants and Eateries",
+    "hostelCanteens": "<bold>Hostel Canteens:</bold> Every hostel has its own canteen for inexpensive food, quick meals, and late-night snacks.",
+    "withinInstitute": "<bold>Within the Institute:</bold> <gulmoharrestaurant>Gulmohar Restaurant</gulmoharrestaurant>, <dominospizza>Domino's Pizza</dominospizza> (near <hostelone>Hostel 1</hostelone>), <kresit>KReSIT</kresit> canteen, <lhcfoodcourt>LHC Food Court</lhcfoodcourt>, <cafe>Cafe 92</cafe>, <ccd>CCD</ccd> (<esedbuilding>ESED building</esedbuilding>), <laxmi>Laxmi</laxmi> (near <maingate>Main Gate</maingate>).",
+    "hiranandani": "<bold><hiranandani>Hiranandani</hiranandani>:</bold> <kfc>KFC</kfc>, <subway>Subway</subway>, <pizzahut>Pizza Hut</pizzahut>, <starbucks>Starbucks</starbucks>, <naturals>Naturals</naturals>, <baskinrobbins>Baskin Robbins</baskinrobbins> and many more."
+  },
+  "entertainment": {
+    "heading": "Entertainment",
+    "cinema": "<bold>Cinema:</bold> <pvr>PVR</pvr> (<mulund>Mulund</mulund>), <cinepolis>Cinepolis</cinepolis> (<bhandup>Bhandup</bhandup>), <inox>Inox</inox> (<ghatkopar>Ghatkopar</ghatkopar>), and <carnivalhuma>Carnival Huma</carnivalhuma> (<kanjurmarg>Kanjurmarg</kanjurmarg>).",
+    "sports": "<bold>Sports:</bold> Watch cricket at <wankhedestadium>Wankhede Stadium</wankhedestadium>.",
+    "theatreMusic": "<bold>Theatre and Music:</bold> <prithvitheatre>Prithvi Theatre</prithvitheatre> offers student discounts on Tuesdays and Wednesdays.",
+    "sightseeing": "<bold>Sightseeing:</bold> <gatewayofindia>Gateway of India</gatewayofindia>, <marinedrive>Marine Drive</marinedrive>, <hajiali>Haji Ali</hajiali>, <elephantacaves>Elephanta Caves</elephantacaves>."
+  },
+  "transport": {
+    "heading": "Public Transport @ IITB",
+    "cycling": "<bold>Cycling:</bold> Quick, eco-friendly and fun. Cycle repair shops at <marketgate>Market Gate</marketgate> and near <hthree>H3</hthree>.",
+    "eshuttle": "<bold><eshuttle>E-Shuttle</eshuttle>:</bold> Runs between residential and academic area for <inr>INR 10</inr> per ride.",
+    "autorickshaws": "<bold>Auto-rickshaws:</bold> Available inside and outside the institute.",
+    "taxis": "<bold>Taxis:</bold> <uber>Uber</uber> and <ola>Ola</ola> for comfortable group travel."
+  }
+}
